@@ -8,7 +8,7 @@ https://cdn.jsdelivr.net/gh/remonplague/Belladonna@683a9d5db10879431ea026427638a
 
 PER TORNARE A QUESTA VERSIONE
 Pannello di ForumFree > Grafica > Codice HTML > riquadro 1 ("in cima"):
-sostituire il codice del commit (le quattro volte in cui compare dopo "Belladonna@")
+sostituire il codice del commit (le tre volte in cui compare dopo "Belladonna@", piu' quella nel commento in cima)
 con 683a9d5db10879431ea026427638a4d6ac14d73b e salvare. Nient'altro: gli altri riquadri
 e il CSS di ForumFree non cambiano tra le due versioni.
 
