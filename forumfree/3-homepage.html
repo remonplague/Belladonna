@@ -1,0 +1,70 @@
+<!-- BELLADONNA - HOMEPAGE: il lago di notte con la stagione che cade dal cielo e il lunario; la Ninna Nanna (le notti al Solstizio, i sette frammenti, lo stato del Velo); la Piazza (avvisi, ultime attivita', chi passeggia, il Consiglio, ultimi arrivi); i quattro Collegi; la mappa di Belladonna con chi ci vive. Stile in bd.css, script in bd.js (GitHub: remonplague/Belladonna).
+     data-bd-year: l'anno di gioco (giorno e mese sono quelli di oggi).
+     data-bd-ninna: lo stato della Ninna Nanna, da 1 a 5 (1 Salda, 2 Incrinata, 3 Sottile, 4 Lacerata, 5 Spezzata).
+     data-bd-fragments: quanti frammenti della Sovrana sono stati ritrovati, da 0 a 7. -->
+<section class="bd-hero" id="bd-land" data-bd-hero="1" data-bd-year="2027" aria-label="Benvenuto a Belladonna">
+<div class="bd-hero-ph" aria-hidden="true"></div>
+<div class="bd-hero-moon" aria-hidden="true"></div>
+<div class="bd-hero-fog" aria-hidden="true"><i></i><i></i></div>
+<canvas class="bd-hero-cv" aria-hidden="true"></canvas>
+<div class="bd-hero-light" aria-hidden="true"></div>
+<div class="bd-hero-grid">
+<div class="bd-hero-t">
+<p class="bd-k"><span>Una citt&agrave; che non compare sulle mappe</span><span data-c="y">2027</span></p>
+<h1 class="bd-wm">Belladonna</h1>
+<p class="bd-sub">La Sovrana &egrave; morta. Chi canter&agrave; la Ninna Nanna?</p>
+<p class="bd-lede">Da quattro secoli la Ninna Nanna tiene addormentati i Dormienti: finch&eacute; dormono, la magia non la vede nessuno. Ogni Solstizio d&rsquo;inverno la Sovrana di Belladonna la cantava di nuovo dal campanile. La notte di Ognissanti l&rsquo;hanno trovata morta nel suo giardino. Il suo potere non &egrave; passato a un&rsquo;erede: si &egrave; spezzato in sette frammenti ed &egrave; finito dentro sette streghe. Ora lo Studio riapre, i Collegi si guardano in cagnesco e il Solstizio si avvicina.</p>
+<div class="bd-cta"><a class="bd-btn is-main" href="/?f=65123548">Scrivi la scheda</a><a class="bd-btn" href="/?f=65116991">Il Grimorio</a><a class="bd-btn is-ghost" href="/?f=65123549">Prenota un volto</a></div>
+</div>
+<aside class="bd-alm" data-bd-clock="1" data-bd-sun="1" data-bd-moon="1" aria-label="Il lunario di Belladonna">
+<header class="bd-alm-h"><span class="bd-alm-k">Il lunario</span><b><span data-c="wd">&nbsp;</span> <span data-c="date">&nbsp;</span> <span data-c="y">2027</span></b></header>
+<div class="bd-alm-moon"><i data-moon="i"></i><span><b data-moon="n">&hellip;</b><small data-moon="p"></small></span></div>
+<div class="bd-alm-clock"><b data-c="hm">--:--</b><small>ora di Belladonna &middot; <em data-c="part">&nbsp;</em> &middot; <em data-c="season">&nbsp;</em></small></div>
+<ul class="bd-alm-l">
+<li><i class="bd-i" data-ico="sunrise"></i><span>Alba</span><b data-sun="rise">--:--</b></li>
+<li><i class="bd-i" data-ico="sunset"></i><span>Tramonto</span><b data-sun="set">--:--</b></li>
+<li data-bd-wx="1"><i class="bd-wx-i"></i><span>Sul lago</span><b><span class="bd-wx-t">--&deg;</span> <small class="bd-wx-d">si guarda il cielo&hellip;</small></b></li>
+</ul>
+</aside>
+</div>
+<nav class="bd-quick" aria-label="Per cominciare">
+<a href="/?f=65116991"><span class="bd-q-r" data-rune="candela"></span><span><b>Prima di tutto, il Grimorio</b><small>La citt&agrave;, la magia, i Collegi e le regole.</small></span><i>&rarr;</i></a>
+<a href="/?f=65116990" data-bd-cal="1"><span class="bd-q-r" data-rune="clessidra"></span><span><b>Il calendario delle giocate</b><small>Chi gioca, dove, e a chi tocca.</small></span><i>&rarr;</i></a>
+<a href="/?f=65123550"><span class="bd-q-r" data-rune="falena"></span><span><b>Cerca un legame</b><small>Compagni di stanza, rivali, amori e debiti.</small></span><i>&rarr;</i></a>
+</nav>
+</section>
+
+<section class="bd-ninna" aria-label="La Ninna Nanna">
+<div class="bd-nn-sol"><span class="bd-nn-k">Il Solstizio</span><b data-bd-sol="1">&ndash;</b><small data-bd-sol-l="1">notti al Solstizio</small><em><span data-bd-sov="1">&ndash;</span> notti senza Sovrana</em></div>
+<div class="bd-nn-fr"><span class="bd-nn-k">I sette frammenti &middot; <b data-bd-frag-n="1">0</b> di 7 ritrovati</span><div data-bd-fragments="2"></div><small>Uno per ogni Arte. Chi li riunisce potr&agrave; cantare la Ninna Nanna, o spegnerla per sempre.</small></div>
+<div class="bd-nn-st" data-bd-ninna="2"></div>
+</section>
+
+<section class="bd-hall" aria-label="La Piazza">
+<div class="bd-notices">
+<header class="bd-sh"><span class="bd-sh-k">Affissi sotto la Noce</span><h2>Gli avvisi</h2></header>
+<a class="bd-not" href="/?f=65116990"><span class="bd-not-s" aria-hidden="true">I</span><time><b>08</b>dic</time><span><b>La Soglia &egrave; aperta</b><small>Belladonna accoglie i primi arrivati. Leggete il Grimorio, prenotate un volto, scegliete un Collegio.</small></span></a>
+<a class="bd-not" href="/?f=65123548"><span class="bd-not-s" aria-hidden="true">II</span><time><b>08</b>dic</time><span><b>Il Libro dei Nomi accetta schede</b><small>Fino a sei personaggi per account. Streghe, Occhi Aperti, Lunatici e Notturni.</small></span></a>
+<a class="bd-not" href="/?f=65116990"><span class="bd-not-s" aria-hidden="true">III</span><time><b>21</b>dic</time><span><b>Il Ballo del Solstizio</b><small>Nella sala grande dello Studio, la notte pi&ugrave; lunga dell&rsquo;anno. Nessuno sa chi canter&agrave;.</small></span></a>
+</div>
+<div class="bd-latest al-latest">
+<header class="bd-sh"><span class="bd-sh-k">I Sussurri, il forum e le giocate</span><h2>Ultime attivit&agrave;</h2></header>
+<div class="wg-hub"></div>
+</div>
+<div class="bd-side">
+<div class="bd-roll"><header class="bd-sh is-s"><span class="bd-sh-k">Chi passeggia adesso</span><h2>Per le strade <em data-bd-online-n="1">0</em></h2></header><ul class="bd-roll-l" data-bd-online="1"><li class="is-none">Si accendono le finestre&hellip;</li></ul></div>
+<div class="bd-staff"><header class="bd-sh is-s"><span class="bd-sh-k">Lo staff</span><h2>Il Consiglio della Noce</h2></header><div class="tc-staff-list" data-auto="1"><span class="tc-mem"><span class="tc-pic">S</span><span class="tc-mem-t"><b>Skylark</b><small>amministrazione</small></span></span></div></div>
+<div class="bd-new"><header class="bd-sh is-s"><span class="bd-sh-k">Appena scesi dal Notturno</span><h2>Ultimi arrivi</h2></header><ul class="bd-new-l" data-bd-new="1"><li class="is-none">Il Libro dei Nomi &egrave; ancora bianco.</li></ul></div>
+</div>
+</section>
+
+<section class="bd-collegi-s" aria-label="I quattro Collegi">
+<header class="bd-sh is-c"><span class="bd-sh-k">Lo Studio &middot; dove si dorme, si litiga e si cresce</span><h2>I quattro Collegi</h2></header>
+<div class="bd-collegi" data-bd-collegi="1"></div>
+</section>
+
+<section class="bd-city" aria-label="La mappa di Belladonna">
+<header class="bd-sh is-c"><span class="bd-sh-k"><b data-bd-total="1">0</b> nomi nel Libro &middot; chi vive a Belladonna</span><h2>La mappa di Belladonna</h2></header>
+<div class="bd-census" data-bd-census="1"></div>
+<div class="bd-atlas" data-bd-map="1"><p class="bd-atlas-wait">Si srotola la mappa&hellip;</p></div>
+</section>
