@@ -1,6 +1,7 @@
 /* Belladonna - grafica (the26thforce.forumfree.it). Codice di Skylark. Tutti i diritti riservati.
    Motore grafico derivato da quello di Shadowhunters Rebirth (e prima ancora Spyiconic, Incantatio,
    Excelsior e Oltre la Foschia); identita' visiva nuova: lo strato BELLADONNA in fondo ha l'ultima parola. */
+@import url("https://fonts.googleapis.com/css2?family=Italiana&family=Cousine:wght@400;700&family=Arimo:wght@400;700&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap");
 /* Shadowhunters Rebirth - skin (shrgdr.forumfree.it). Codice di Skylark. Tutti i diritti riservati.
    Struttura del motore derivata da Spyiconic, Incantatio, Excelsior, Oltre la Foschia e Avatar Legends; identita' visiva nuova. */
 html body{font: 13px/1.6 var(--f-text); color:var(--text); background:var(--page); background-image:none}
@@ -5062,3 +5063,290 @@ html.wg-light .wg-card .wg-chips a{background:rgba(255,255,255,.7)!important; co
 /* scheda: nelle tasche una stellina al posto del pugnale; i segni dello Sfinimento in corsivo */
 .bd-tags i::before{content:'\2726\00a0'!important; color:var(--gold-text)}
 .ex-ds-traits p.bd-marks{font:italic 400 16px/1.5 var(--f-quote); color:var(--muted)}
+
+/* =====================================================================
+   BELLADONNA - VERSIONE 2 "NOTTE DI CARTA"
+   La citta' vista da lontano: una foto della valle che resta ferma dietro a tutto, velata di seppia;
+   l'inchiostro (le testate scure, damascate, con il bagliore color vino) e la carta (i fogli chiari
+   su cui si legge). Titoli in maiuscolo, etichette piccole a macchina da scrivere, una capsula con la
+   tavola della belladonna al posto del logo.
+   La versione 1 (viola e oro) e' nella cartella versioni/v1 del repository.
+   ===================================================================== */
+:root:root{
+ --ng-paper:#cdc8c0; --ng-paper-2:#d9d4cd; --ng-paper-3:#bfb9b1; --ng-paper-rgb:205,200,192;
+ --ng-ink:#1d1a1b; --ng-ink-2:#433c3e; --ng-ink-3:#6c6365; --ng-ink-rgb:29,26,27;
+ --ng-rule:rgba(29,26,27,.15); --ng-rule-2:rgba(29,26,27,.3);
+ --ng-night:#121011; --ng-night-2:#181516; --ng-night-3:#211d1e;
+ --ng-wine:#55212f; --ng-wine-rgb:118,40,58; --ng-gilt:#c4a46a; --ng-gilt-rgb:196,164,106;
+ --ng-disp:'Italiana', 'Cormorant Garamond', Georgia, serif;
+ --ng-cap:'Cormorant Garamond', Georgia, serif;
+ --ng-mono:'Cousine', 'Courier New', monospace;
+ --ng-sans:'Arimo', Arial, sans-serif;
+ --ng-text:'STIX Two Text', 'EB Garamond', Georgia, serif;
+ --ng-damask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23d8c39a' stroke-opacity='.085' stroke-width='1'%3E%3Cpath d='M32 7c5.5 5.5 5.5 12.5 0 19-5.5-6.5-5.5-13.5 0-19zM32 38c5.5 6.5 5.5 13.5 0 19-5.5-5.5-5.5-12.5 0-19zM7 32c5.5-5.5 12.5-5.5 19 0-6.5 5.5-13.5 5.5-19 0zM38 32c6.5-5.5 13.5-5.5 19 0-5.5 5.5-12.5 5.5-19 0z'/%3E%3Ccircle cx='32' cy='32' r='2.4'/%3E%3Cpath d='M0 4l4-4M60 0l4 4M0 60l4 4M64 60l-4 4'/%3E%3C/g%3E%3C/svg%3E");
+ --ng-cap-img:url("https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Atropa_belladonna_%28K%C3%B6hler%29.jpg/960px-Atropa_belladonna_%28K%C3%B6hler%29.jpg");
+ --ng-tone:grayscale(1) sepia(.75) hue-rotate(-28deg) saturate(1.35) contrast(1.08) brightness(.92);
+
+ --page:#0f0e0e; --frame:#121011; --panel:#161314; --panel2:#1b1819; --panel3:#231f20; --tile:#2b2627; --head:#131112; --bar:#0b0a0a;
+ --line:#272223; --line2:#352f30; --line3:#544b4c;
+ --text:#d8d2ca; --text-strong:#f0ebe3; --soft:#c3bbb2; --muted:#9a918a; --dim:#857c76; --faint:#676060;
+ --gold:#6c2a3a; --gold-text:#c4a46a; --acc:#c4a46a; --acc-rgb:196,164,106; --on-acc:#120f10;
+ --plum:#6c2a3a; --plum-rgb:118,40,58; --ember:#8c3c50; --ember-rgb:140,60,80; --candle:#c4a46a; --candle-rgb:196,164,106;
+ --rose:#c19aa2; --red:#8c3c50; --witch:#e6d4ae; --witch-rgb:230,212,174;
+ --storm:#c4a46a; --storm-rgb:196,164,106; --adamas:#c4a46a; --adamas-rgb:196,164,106;
+ --forge:linear-gradient(180deg,#e7d3a8 0%,#c4a46a 50%,#8a6c3a 100%);
+ --berry:linear-gradient(180deg,#9a4a5e 0%,#6c2a3a 55%,#3f1621 100%);
+ --f-title:'Arimo', Arial, sans-serif; --f-caps:'Arimo', Arial, sans-serif; --f-mono:'Cousine', monospace;
+ --f-text:'STIX Two Text', 'EB Garamond', Georgia, serif; --f-card:'STIX Two Text', Georgia, serif;
+ --bg-photo:url("https://images.unsplash.com/photo-1734941932467-825ef7cc4096?w=2000&q=58&auto=format&fit=crop");
+ --bg-filter:grayscale(.6) sepia(.38) hue-rotate(-14deg) brightness(.44) contrast(1.08);
+ --runes:none;
+}
+html.wg-light:root{
+ --bg-filter:grayscale(.75) sepia(.3) hue-rotate(-14deg) brightness(.78) contrast(.92);
+ --page:#2a2627;
+}
+
+/* ---------- il fondo: la valle ferma dietro a tutto, puntinata come una vecchia stampa ---------- */
+html body{background:#0f0e0e!important; font:400 15px/1.7 var(--ng-text)!important}
+html body::before{background:var(--bg-photo) center 38% / cover no-repeat!important; filter:var(--bg-filter)!important}
+html body::after{background:radial-gradient(rgba(240,232,220,.075) 1px, transparent 1.25px) 0 0 / 24px 24px, var(--grain), radial-gradient(ellipse 120% 90% at 50% 35%, transparent 38%, rgba(6,5,5,.78))!important; opacity:1!important}
+html body .container{background:none!important; box-shadow:none!important}
+html body .container::before, html body .container::after{border-color:rgba(240,232,220,.07)!important}
+html.wg-light body{background:#3a3536!important}
+
+/* ---------- la barra in alto: sottile, scura, scritta piccola ---------- */
+html body .wg-topbar{background:rgba(17,15,16,.93)!important; border-bottom:1px solid rgba(240,232,220,.07)!important; box-shadow:0 8px 24px -14px #000!important; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px)}
+html body .wg-topbar::before, html body .wg-topbar::after{display:none!important}
+html body .wg-topbar ul.right>li.wg-nav>a, html body .wg-topbar ul.left>li>a{font:700 9px/1 var(--ng-sans)!important; letter-spacing:.26em!important; color:#bdb5ac!important}
+html body .wg-topbar .bd-brand .bd-word, html body .wg-topbar .bd-word{font-family:var(--ng-disp)!important; font-style:normal!important; text-transform:uppercase; letter-spacing:.08em!important}
+html.wg-light body .wg-topbar{background:rgba(232,227,220,.95)!important}
+html.wg-light body .wg-topbar ul.right>li.wg-nav>a, html.wg-light body .wg-topbar ul.left>li>a{color:#3e3739!important}
+
+/* ---------- la capsula: la tavola della belladonna in una cornice ovale, con un'orbita e due stelle ---------- */
+.ng-cap{position:relative; width:212px; height:340px; margin:0 auto 26px; isolation:isolate}
+.ng-cap-in{position:absolute; inset:0; border-radius:999px; overflow:hidden; border:7px solid #0d0b0c; box-shadow:0 0 0 1px rgba(240,232,220,.12), 0 30px 60px -20px rgba(0,0,0,.85), 0 0 70px -10px rgba(var(--ng-gilt-rgb),.25); background:#d9c7b6}
+.ng-cap-in::before{content:''; position:absolute; inset:-4%; background:var(--ng-cap-img) 50% 22% / 128% auto no-repeat; filter:var(--ng-tone); transform:scale(1.02); transition:transform 6s ease}
+.ng-cap:hover .ng-cap-in::before{transform:scale(1.08)}
+.ng-cap-in::after{content:''; position:absolute; inset:0; background:radial-gradient(ellipse 80% 60% at 50% 30%, transparent 50%, rgba(60,20,30,.35)), linear-gradient(180deg, transparent 70%, rgba(40,14,22,.35))}
+.ng-orbit{position:absolute; left:-46px; right:-46px; top:52%; height:150px; overflow:visible; pointer-events:none; z-index:2}
+.ng-orbit ellipse{fill:none; stroke:rgba(240,232,220,.55); stroke-width:1}
+.ng-orbit .o-back{stroke-dasharray:2 5; stroke:rgba(240,232,220,.3)}
+.ng-orbit .o-star{fill:#f0e8dc; animation:ng-twinkle 4s ease-in-out infinite}
+.ng-orbit .o-star.s2{animation-delay:1.7s}
+.ng-orbit .o-moon{fill:#f0e8dc; filter:drop-shadow(0 0 6px rgba(240,232,220,.7))}
+@keyframes ng-twinkle{0%, 100%{opacity:.95; transform-box:fill-box; transform-origin:center; transform:scale(1)} 50%{opacity:.45; transform-box:fill-box; transform-origin:center; transform:scale(.72)}}
+.ng-cap.is-mini{width:74px; height:118px; margin:0 auto 14px}
+.ng-cap.is-mini .ng-cap-in{border-width:4px}
+.ng-cap.is-mini .ng-orbit{left:-22px; right:-22px; height:60px}
+
+/* ---------- la homepage: tutto al centro, come un frontespizio ---------- */
+html body #bd-land.bd-hero{min-height:0!important; padding:70px 20px 40px!important; background:none!important; border:0!important; box-shadow:none!important; overflow:visible!important}
+html body #bd-land .bd-hero-ph, html body #bd-land .bd-hero-light, html body #bd-land .bd-hero-moon{display:none!important}
+html body #bd-land .bd-hero-fog{opacity:.35!important}
+html body #bd-land .bd-hero-grid{display:flex!important; flex-direction:column!important; align-items:center!important; gap:30px!important; max-width:980px!important; margin:0 auto!important; grid-template-columns:none!important}
+html body #bd-land .bd-hero-t{max-width:760px!important; margin:0 auto!important; text-align:center!important; display:flex; flex-direction:column; align-items:center}
+html body #bd-land .bd-k{order:3; justify-content:center!important; gap:14px!important; margin:16px 0 0!important; font:700 9px/1 var(--ng-sans)!important; letter-spacing:.34em!important; color:#cfc8bf!important; text-shadow:0 0 12px rgba(240,232,220,.35)}
+html body #bd-land .bd-k span+span::before{content:'|'; margin-right:14px; opacity:.6}
+html body #bd-land .bd-wm{order:1; margin:0!important; font:400 clamp(54px, 9vw, 104px)/.95 var(--ng-disp)!important; font-style:normal!important; text-transform:uppercase; letter-spacing:.06em!important; color:#ece6dd!important; background:none!important; -webkit-text-fill-color:currentColor!important; text-shadow:0 0 28px rgba(240,232,220,.28), 0 2px 0 rgba(0,0,0,.4)!important}
+html body #bd-land .bd-wm::before, html body #bd-land .bd-wm::after{display:none!important}
+html body #bd-land .bd-sub{order:2; margin:14px 0 0!important; font:600 15px/1.3 var(--ng-cap)!important; font-style:normal!important; letter-spacing:.3em!important; text-transform:uppercase; color:#e4ddd3!important; text-shadow:0 0 14px rgba(240,232,220,.4)}
+html body #bd-land .bd-lede{order:4; max-width:640px!important; margin:26px auto 0!important; font:400 15px/1.75 var(--ng-text)!important; color:#cfc7bd!important; text-align:center!important}
+html body #bd-land .bd-cta{order:5; justify-content:center!important; gap:10px!important; margin:28px 0 0!important}
+html body #bd-land .bd-btn{height:auto!important; padding:13px 20px!important; border:1px solid rgba(240,232,220,.1)!important; border-radius:0!important; background:rgba(22,19,20,.9)!important; box-shadow:0 10px 24px -12px #000!important; font:700 9px/1 var(--ng-sans)!important; letter-spacing:.3em!important; color:#c9c1b7!important; text-shadow:none!important; clip-path:none!important}
+html body #bd-land .bd-btn.is-main{background:var(--ng-wine)!important; border-color:rgba(var(--ng-gilt-rgb),.35)!important; color:#efe6d6!important}
+html body #bd-land .bd-btn:hover{background:#2a2425!important; color:#fff!important}
+html body #bd-land .bd-cap-wrap{order:0}
+
+/* il lunario diventa la striscia di carta delle statistiche */
+html body #bd-land .bd-alm{display:flex!important; flex-wrap:wrap; align-items:stretch; justify-content:center; width:min(940px, 100%)!important; max-width:none!important; margin:6px auto 0!important; padding:0!important; border:0!important; border-radius:0!important; outline:1px solid rgba(240,232,220,.08); outline-offset:6px; background:rgba(var(--ng-paper-rgb),.9)!important; box-shadow:0 24px 50px -24px #000!important; color:var(--ng-ink)!important; clip-path:none!important; -webkit-mask:none!important; mask:none!important}
+html body #bd-land .bd-alm::before, html body #bd-land .bd-alm::after{display:none!important}
+html body #bd-land .bd-alm>*, html body #bd-land .bd-alm-l>li{flex:1 1 0; min-width:120px; display:flex!important; flex-direction:column!important; align-items:center!important; justify-content:center!important; gap:5px!important; margin:0!important; padding:18px 12px!important; border:0!important; border-left:1px solid var(--ng-rule)!important; background:none!important; text-align:center!important; color:var(--ng-ink)!important}
+html body #bd-land .bd-alm>*:first-child{border-left:0!important}
+html body #bd-land .bd-alm-l{display:contents!important}
+html body #bd-land .bd-alm-h b, html body #bd-land .bd-alm-clock b, html body #bd-land .bd-alm-l b, html body #bd-land .bd-alm-moon b{font:500 17px/1.1 var(--ng-cap)!important; font-style:normal!important; letter-spacing:.02em!important; color:var(--ng-ink)!important; text-transform:uppercase}
+html body #bd-land .bd-alm-clock b{font-size:26px!important}
+html body #bd-land .bd-alm-k, html body #bd-land .bd-alm small, html body #bd-land .bd-alm-l span, html body #bd-land .bd-alm em{font:400 8px/1.4 var(--ng-sans)!important; font-style:normal!important; letter-spacing:.24em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
+html body #bd-land .bd-alm .bd-i, html body #bd-land .bd-alm .bd-wx-i{display:none!important}
+html body #bd-land .bd-alm-moon{flex-direction:row!important; gap:10px!important}
+html body #bd-land .bd-alm-moon i{width:30px!important; height:30px!important; margin:0!important; filter:grayscale(1) contrast(1.2) brightness(.5)}
+html body #bd-land .bd-alm-moon span{display:flex; flex-direction:column; align-items:flex-start; gap:3px}
+
+/* i tre ingressi: tre piastrine scure */
+html body #bd-land .bd-quick{display:grid!important; grid-template-columns:repeat(3, minmax(0,1fr))!important; gap:12px!important; max-width:940px!important; margin:34px auto 0!important; padding:0!important; border:0!important; background:none!important}
+html body #bd-land .bd-quick a{display:flex!important; align-items:center!important; gap:14px!important; padding:16px 18px!important; border:1px solid rgba(240,232,220,.08)!important; border-radius:0!important; background:rgba(18,16,17,.88)!important; box-shadow:0 14px 30px -18px #000!important; color:#d8d0c6!important; clip-path:none!important}
+html body #bd-land .bd-quick a:hover{background:rgba(32,27,28,.95)!important}
+html body #bd-land .bd-quick b{display:block; font:700 9px/1.3 var(--ng-sans)!important; letter-spacing:.24em!important; text-transform:uppercase; color:#e6dfd5!important}
+html body #bd-land .bd-quick small{display:block; margin-top:5px; font:400 13px/1.4 var(--ng-text)!important; font-style:italic; color:#a69d94!important}
+html body #bd-land .bd-quick .bd-q-r{flex:0 0 40px; width:40px!important; height:40px!important; border-radius:0!important; border:1px solid rgba(240,232,220,.12)!important; background:#0d0b0c!important; color:#d8c39a!important}
+html body #bd-land .bd-quick i{font-style:normal; color:#8e857d!important}
+
+/* ---------- le targhe: il nome di ogni gruppo di sezioni su una piastrina scura ---------- */
+html body .board .mback_center{padding:56px 0 30px!important}
+html body .board .mback_center::before, html body .board .mback_center::after{display:none!important; content:none!important}
+html body .board .mback_center .mtitle, html body #forum .container>.board .mtitle{display:inline-block!important; position:relative!important; margin:0!important; padding:15px 26px 14px!important; border:1px solid rgba(240,232,220,.07)!important; background:rgba(17,15,16,.93)!important; box-shadow:0 16px 34px -16px #000!important; font:700 10px/1 var(--ng-sans)!important; font-style:normal!important; letter-spacing:.38em!important; text-transform:uppercase!important; color:#c9c1b7!important; text-shadow:none!important; -webkit-text-fill-color:currentColor!important}
+html body .board .mback_center .mtitle::before{display:none!important; content:none!important}
+html body .board .mback_center .mtitle::after{content:attr(data-kick)!important; display:block!important; position:absolute!important; left:50%!important; top:calc(100% + 14px)!important; transform:translateX(-50%); width:max-content; max-width:80vw; margin:0!important; padding:0!important; border:0!important; background:none!important; font:400 8.5px/1.3 var(--ng-mono)!important; letter-spacing:.2em!important; text-transform:uppercase; color:rgba(230,222,212,.6)!important; opacity:1!important; -webkit-text-fill-color:currentColor!important}
+html body .board .mback_center .mtitle[data-kick=""]::after{display:none!important}
+html body .board .mback_left, html body .board .mback_right{display:none!important}
+html body .board li.av-cat>.mainbg{margin-top:14px!important}
+
+/* ---------- le sezioni: carte in due toni, testata d'inchiostro e foglio di carta ---------- */
+html body .board .big_list:has(>li.wg-card){display:grid!important; grid-template-columns:repeat(2, minmax(0,1fr))!important; gap:22px!important; max-width:1000px!important; margin:0 auto!important}
+html body .board .big_list>li.wg-card{display:grid!important; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)!important; grid-template-rows:150px auto!important; min-height:0!important; border-radius:0!important; border:0!important; background:rgba(var(--ng-paper-rgb),.92)!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 28px 50px -28px #000!important; color:var(--ng-ink)!important; clip-path:none!important; overflow:hidden!important; transform:none!important}
+html body .board .big_list>li.wg-card::after{content:''!important; grid-area:1 / 1 / 2 / 3!important; position:relative!important; inset:auto!important; z-index:0!important; display:block!important; width:auto!important; height:auto!important; margin:0!important; border:0!important; opacity:1!important; background:radial-gradient(ellipse 55% 85% at 24% 55%, rgba(var(--ng-wine-rgb),.55), transparent 72%), var(--ng-damask) 0 0 / 64px 64px, linear-gradient(180deg, #161314, #100e0f)!important; box-shadow:inset 0 -1px 0 rgba(240,232,220,.05)}
+html body .board .big_list>li.wg-card::before, html body .board .big_list>li.wg-card.has-img::before{content:''!important; grid-area:1 / 1 / 2 / 2!important; place-self:center!important; position:relative!important; inset:auto!important; z-index:1!important; display:block!important; width:92px!important; height:92px!important; margin:0!important; border:6px solid #0c0a0b!important; border-radius:0!important; box-shadow:0 0 0 1px rgba(240,232,220,.1), 0 12px 26px -8px #000!important; background:var(--img, none) center / cover no-repeat, #2a2425!important; filter:grayscale(.85) sepia(.25) contrast(1.08) brightness(.82)!important; opacity:1!important; -webkit-mask:none!important; mask:none!important; transform:none!important; transition:filter .4s!important}
+html body .board .big_list>li.wg-card:hover::before{filter:grayscale(.2) sepia(.15) brightness(.95)!important}
+html body .board .big_list>li.wg-card .wg-card-top{display:contents!important}
+html body .board .big_list>li.wg-card .bd-seal{display:none!important}
+html body .board .big_list>li.wg-card .wg-card-title{grid-area:1 / 2 / 2 / 3!important; align-self:center!important; z-index:1!important; margin:0!important; padding:0 22px 0 4px!important; text-align:center!important; font:500 27px/1.05 var(--ng-cap)!important; font-style:normal!important; letter-spacing:.02em!important; text-transform:uppercase!important}
+html body .board .big_list>li.wg-card .wg-card-title::before, html body .board .big_list>li.wg-card .wg-card-title a::before{display:none!important}
+html body .board .big_list>li.wg-card .wg-card-title a{color:#e6e0d7!important; text-shadow:0 2px 12px rgba(0,0,0,.6); -webkit-text-fill-color:currentColor!important}
+html body .board .big_list>li.wg-card .wg-card-title a:hover{color:#fff!important}
+html body .board .big_list>li.wg-card .wg-card-desc{grid-area:2 / 2 / 3 / 3!important; align-self:start; margin:22px 22px 22px 6px!important; padding:14px 16px!important; border:1px solid var(--ng-rule)!important; box-shadow:inset 0 0 0 4px rgba(255,255,255,.12); background:rgba(255,255,255,.08)!important; font:400 9px/1.6 var(--ng-mono)!important; letter-spacing:.08em!important; text-transform:uppercase; text-align:justify!important; color:var(--ng-ink-2)!important; max-height:none!important; -webkit-line-clamp:unset!important; display:block!important; overflow:visible!important}
+html body .board .big_list>li.wg-card .wg-chips{grid-column:1 / -1!important; margin:0 22px 18px!important; padding:0!important}
+html body .board .big_list>li.wg-card .wg-chips a{border-radius:0!important; background:rgba(255,255,255,.12)!important; border:1px solid var(--ng-rule)!important; color:var(--ng-ink-2)!important; font:700 8px/1 var(--ng-sans)!important; letter-spacing:.2em!important}
+html body .board .big_list>li.wg-card .wg-card-bar{grid-area:2 / 1 / 3 / 2!important; display:flex!important; flex-direction:column!important; align-items:flex-start!important; justify-content:center!important; gap:6px!important; margin:0!important; padding:22px 10px 22px 26px!important; border:0!important; background:none!important; min-height:0!important}
+html body .board .big_list>li.wg-card .wg-card-bar::before{display:none!important}
+html body .board .big_list>li.wg-card .wg-ava{display:none!important}
+html body .board .big_list>li.wg-card .wg-count{order:-1; margin:0 0 8px!important; padding:0!important; border:0!important; background:none!important; font:400 8px/1 var(--ng-sans)!important; letter-spacing:.22em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
+html body .board .big_list>li.wg-card .wg-last{display:block!important; min-width:0; text-align:left!important}
+html body .board .big_list>li.wg-card .wg-last-title{display:block!important; font:700 9px/1.35 var(--ng-mono)!important; letter-spacing:.06em!important; text-transform:uppercase; color:var(--ng-ink)!important; white-space:normal!important}
+html body .board .big_list>li.wg-card .wg-last-when{font:400 8px/1.5 var(--ng-sans)!important; letter-spacing:.16em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
+html body .board .big_list>li.wg-card .wg-last-who{font:400 8px/1.5 var(--ng-sans)!important; letter-spacing:.16em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
+html body .board .big_list>li.wg-card .wg-last-who a{color:#7a2e40!important; font-weight:700}
+html body .board .big_list>li.wg-card .wg-empty, html body .board .big_list>li.wg-card .wg-last em, html body .board .big_list>li.wg-card .wg-card-bar em{font:italic 400 13px/1.4 var(--ng-text)!important; letter-spacing:0!important; text-transform:none; color:var(--ng-ink-3)!important}
+
+/* i luoghi del gioco: carte larghe, la foto in alto e un sigillo quadrato a cavallo */
+html body .board li.wg-cat-game .big_list:has(>li.wg-card){grid-template-columns:minmax(0,1fr)!important; max-width:880px!important; gap:30px!important}
+html body .board li.wg-cat-game .big_list>li.wg-card{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)!important; grid-template-rows:180px auto auto!important; grid-column:auto!important}
+html body .board li.wg-cat-game .big_list>li.wg-card::after{grid-area:1 / 1 / 2 / 3!important; background:var(--img, none) center 55% / cover no-repeat, #1a1617!important; filter:grayscale(.35) sepia(.3) hue-rotate(-10deg) contrast(1.05) brightness(.86)!important}
+html body .board li.wg-cat-game .big_list>li.wg-card::before{display:none!important}
+html body .board li.wg-cat-game .big_list>li.wg-card .bd-seal{display:flex!important; align-items:center; justify-content:center; grid-area:1 / 1 / 2 / 3!important; place-self:end center!important; position:relative!important; z-index:3!important; width:74px!important; height:74px!important; margin:0 0 -37px!important; padding:15px!important; border-radius:0!important; border:6px solid #2b2627!important; background:#110f10!important; color:#e2cfa4!important; box-shadow:0 0 0 1px rgba(240,232,220,.12), 0 10px 40px 4px rgba(var(--ng-gilt-rgb),.28)!important}
+html body .board li.wg-cat-game .big_list>li.wg-card .bd-seal::before, html body .board li.wg-cat-game .big_list>li.wg-card .bd-seal::after{display:none!important}
+html body .board li.wg-cat-game .big_list>li.wg-card .wg-card-title{grid-area:2 / 1 / 3 / 2!important; align-self:end!important; margin:52px 16px 0 34px!important; padding:0 0 10px!important; border-bottom:1px solid var(--ng-rule-2)!important; text-align:left!important; font:500 40px/.98 var(--ng-cap)!important; letter-spacing:-.01em!important}
+html body .board li.wg-cat-game .big_list>li.wg-card .wg-card-title a{color:var(--ng-ink)!important; text-shadow:none!important}
+html body .board li.wg-cat-game .big_list>li.wg-card .wg-card-title a:hover{color:#6c2a3a!important}
+html body .board li.wg-cat-game .big_list>li.wg-card .wg-card-desc{grid-area:2 / 2 / 4 / 3!important; align-self:center; margin:52px 34px 30px 10px!important; padding:18px 20px!important; font:400 14px/1.65 var(--ng-text)!important; letter-spacing:0!important; text-transform:none!important; color:var(--ng-ink)!important}
+html body .board li.wg-cat-game .big_list>li.wg-card .wg-card-bar{grid-area:3 / 1 / 4 / 2!important; padding:14px 16px 30px 34px!important; justify-content:flex-start!important}
+html body .board li.wg-cat-game .big_list>li.wg-card .wg-last-title{font:600 13px/1.3 var(--ng-cap)!important; letter-spacing:.06em!important}
+
+/* ---------- le pagine interne: la testata e' un frontespizio piccolo ---------- */
+html body .container>.header, html body h1.header.wg-hero{min-height:0!important; height:auto!important; margin:0!important; padding:46px 20px 26px!important; background:none!important; border:0!important; box-shadow:none!important; text-align:center!important; overflow:visible!important}
+html body .container>.header::before, html body .container>.header::after, html body h1.header.wg-hero::before, html body .header .wg-hero-art{display:none!important}
+html body .container>.header a{display:flex!important; flex-direction:column; align-items:center; gap:10px; text-decoration:none}
+html body .container>.header a::before{display:none!important}
+html body .container>.header a>span:not(.wg-tagline){font:400 clamp(40px, 6vw, 62px)/1 var(--ng-disp)!important; font-style:normal!important; text-transform:uppercase; letter-spacing:.07em!important; color:#ece6dd!important; text-shadow:0 0 24px rgba(240,232,220,.25)!important; background:none!important; -webkit-text-fill-color:currentColor!important}
+html body .container>.header .wg-tagline{font:700 8.5px/1 var(--ng-sans)!important; font-style:normal!important; letter-spacing:.34em!important; text-transform:uppercase; color:#cfc8bf!important}
+html body .container>.header .wg-tagline::before, html body .container>.header .wg-tagline::after{display:none!important}
+html body .container>ul.nav{justify-content:center!important; background:none!important; border:0!important; box-shadow:none!important}
+html body .container>ul.nav, html body .container>ul.nav a{font:400 8.5px/1 var(--ng-sans)!important; letter-spacing:.22em!important; text-transform:uppercase; color:#b7afa6!important}
+
+/* la testata di una sezione: come una carta di luogo, foto in alto e foglio sotto */
+html body .wg-sec-head{display:grid!important; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)!important; grid-template-rows:200px auto!important; max-width:880px!important; min-height:0!important; margin:10px auto 34px!important; padding:0!important; border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.93)!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 30px 60px -30px #000!important; overflow:hidden!important; color:var(--ng-ink)!important; clip-path:none!important}
+html body .wg-sec-head::before{content:''!important; grid-area:1 / 1 / 2 / 3!important; position:relative!important; inset:auto!important; display:block!important; width:auto!important; height:auto!important; border:0!important; background:var(--img, none) center 55% / cover no-repeat, #1a1617!important; filter:grayscale(.35) sepia(.3) hue-rotate(-10deg) contrast(1.05) brightness(.86)!important; opacity:1!important; -webkit-mask:none!important; mask:none!important}
+html body .wg-sec-head::after{display:none!important}
+html body .wg-sec-head .wg-sec-text{display:contents!important}
+html body .wg-sec-head h2{grid-area:2 / 1 / 3 / 2!important; align-self:start; margin:44px 16px 0 34px!important; padding:0 0 10px!important; border-bottom:1px solid var(--ng-rule-2)!important; font:500 42px/.98 var(--ng-cap)!important; font-style:normal!important; letter-spacing:-.01em!important; text-transform:uppercase!important; color:var(--ng-ink)!important; text-shadow:none!important; background:none!important; -webkit-text-fill-color:currentColor!important}
+html body .wg-sec-head h2::before, html body .wg-sec-head h2::after{display:none!important}
+html body .wg-sec-head p{grid-area:2 / 2 / 3 / 3!important; margin:40px 34px 0 10px!important; padding:18px 20px!important; border:1px solid var(--ng-rule)!important; box-shadow:inset 0 0 0 4px rgba(255,255,255,.12); font:400 14.5px/1.65 var(--ng-text)!important; font-style:normal!important; text-align:justify; color:var(--ng-ink)!important; max-width:none!important}
+html body .wg-sec-head .wg-sec-meta{grid-area:3 / 1 / 4 / 3!important; margin:0!important; padding:18px 34px 28px!important; text-align:center}
+html body .wg-sec-head .wg-sec-meta em{font:400 8.5px/1.4 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.22em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
+html body .wg-sec-head .wg-sec-acts{grid-area:1 / 1 / 2 / 3!important; place-self:end end!important; margin:0 16px 14px 0!important; z-index:2}
+html body .wg-sec-head .wg-sec-acts a{border-radius:0!important; border:1px solid rgba(240,232,220,.14)!important; background:rgba(17,15,16,.88)!important; font:700 8px/1 var(--ng-sans)!important; letter-spacing:.24em!important; color:#d4ccc2!important; clip-path:none!important}
+html body .wg-sec-head .bd-sec-rune{grid-area:1 / 1 / 2 / 3!important; place-self:end center!important; position:relative!important; inset:auto!important; z-index:3; display:flex!important; align-items:center; justify-content:center; width:74px!important; height:74px!important; margin:0 0 -37px!important; padding:14px!important; border:6px solid #2b2627!important; border-radius:0!important; background:#110f10!important; color:#e2cfa4!important; opacity:1!important; box-shadow:0 0 0 1px rgba(240,232,220,.12), 0 10px 40px 4px rgba(var(--ng-gilt-rgb),.28)!important; transform:none!important}
+html body .wg-sec-head .bd-sec-rune svg{width:100%!important; height:100%!important; opacity:1!important}
+
+/* l'elenco delle discussioni: righe di carta */
+html body #forum .forum .big_list{max-width:1000px; margin:0 auto!important}
+html body #forum .big_list>li.wg-trow{border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.92)!important; box-shadow:0 0 0 1px rgba(240,232,220,.05), 0 16px 30px -22px #000!important; color:var(--ng-ink)!important; clip-path:none!important}
+html body #forum .big_list>li.wg-trow:hover{background:rgba(var(--ng-paper-rgb),.98)!important}
+html body #forum .big_list>li.wg-trow h3.web a{font:500 22px/1.1 var(--ng-cap)!important; text-transform:uppercase; letter-spacing:.02em!important; color:var(--ng-ink)!important}
+html body #forum .big_list>li.wg-trow h4.desc{font:400 8.5px/1.4 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.14em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
+html body #forum .big_list>li.wg-trow .xx, html body #forum .big_list>li.wg-trow .yy, html body #forum .big_list>li.wg-trow .zz, html body #forum .big_list>li.wg-trow small, html body #forum .big_list>li.wg-trow span{color:var(--ng-ink-3)!important}
+html body #forum .big_list>li.wg-trow .xx a, html body #forum .big_list>li.wg-trow .zz a{color:#6c2a3a!important}
+html body #forum .big_list>li.wg-trow em{font:500 20px/1 var(--ng-cap)!important; color:var(--ng-ink)!important}
+html body #forum .big_list>li.wg-trow .yy>div{border-color:var(--ng-rule)!important; background:rgba(255,255,255,.1)!important}
+html body #forum .big_list>li.wg-trow .wg-ticon{border-radius:0!important; background:#141213!important; color:#d8c39a!important; border-color:rgba(240,232,220,.1)!important}
+
+/* ---------- la discussione: titolo su una targa, testata del personaggio d'inchiostro, testo su carta ---------- */
+html body .topic>.skin_tbl>table.mback, html body table.mback.av-thead{background:none!important; border:0!important; box-shadow:none!important}
+html body .topic table.mback.av-thead .mback_center{padding:20px 0 8px!important; text-align:center!important}
+html body .topic table.mback.av-thead .mtitle, html body .topic table.mback.av-thead h2, html body .topic table.mback.av-thead h1{display:inline-block!important; margin:0!important; padding:16px 30px 13px!important; border:1px solid rgba(240,232,220,.08)!important; background:rgba(22,19,20,.82)!important; box-shadow:0 20px 40px -20px #000!important; font:400 clamp(28px, 4vw, 44px)/1 var(--ng-disp)!important; font-style:normal!important; letter-spacing:.06em!important; text-transform:uppercase!important; color:#e9e3da!important; text-shadow:0 0 20px rgba(240,232,220,.2)!important; -webkit-text-fill-color:currentColor!important}
+
+html body li.post.al3-post:not(.al3-is-sheet) tr.center{display:block!important}
+html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.left{display:block!important; width:auto!important; max-width:none!important; position:static!important; padding:0!important; border:0!important; background:none!important}
+html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right{display:block!important; width:auto!important; padding:0!important; border:0!important; background:none!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc{position:relative!important; top:auto!important; display:grid!important; grid-template-columns:190px minmax(0,1fr)!important; grid-template-rows:auto auto auto 1fr!important; column-gap:34px!important; row-gap:8px!important; align-items:start; min-height:170px; margin:0!important; padding:0 30px 0 0!important; border:1px solid rgba(240,232,220,.06)!important; border-radius:0!important; background:radial-gradient(ellipse 50% 100% at 12% 50%, rgba(var(--ng-wine-rgb),.4), transparent 70%), var(--ng-damask) 0 0 / 64px 64px, linear-gradient(180deg, #171415, #100e0f)!important; box-shadow:0 24px 44px -26px #000!important; text-align:left!important; clip-path:none!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc::before, html body li.post.al3-post:not(.al3-is-sheet) .al-pc::after{display:none!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc-pic{grid-area:1 / 1 / 6 / 2!important; align-self:stretch; width:auto!important; height:auto!important; min-height:170px; margin:0!important; padding:0!important; border:0!important; border-radius:0!important; aspect-ratio:auto!important; overflow:hidden; box-shadow:12px 0 40px -6px rgba(var(--ng-gilt-rgb),.32)!important; -webkit-mask:none!important; mask:none!important; clip-path:none!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc-pic img{width:100%!important; height:100%!important; object-fit:cover!important; object-position:50% 22%!important; border-radius:0!important; filter:sepia(.55) saturate(1.3) hue-rotate(-8deg) contrast(1.05)!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc-pic .al-crest{display:none!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name{grid-column:2!important; margin:34px 0 0!important; padding:0!important; border:0!important; background:none!important; text-align:left!important; clip-path:none!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name::before, html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name::after{display:none!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name a{display:inline-block; padding-bottom:8px; border-bottom:1px solid rgba(var(--ng-gilt-rgb),.55); font:400 clamp(30px, 3.6vw, 46px)/1 var(--ng-disp)!important; font-style:normal!important; letter-spacing:.05em!important; text-transform:uppercase; color:#e8e2d9!important; -webkit-text-fill-color:currentColor!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name small{display:block!important; margin-top:10px!important; font:700 8px/1.5 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.16em!important; text-transform:uppercase; color:#a89f96!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc .olf-chips, html body li.post.al3-post:not(.al3-is-sheet) .al-pc .bd-prof{grid-column:2!important; justify-content:flex-start!important; margin:2px 0 0!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc .olf-chips span, html body li.post.al3-post:not(.al3-is-sheet) .al-pc .bd-pchip{border-radius:0!important; font:700 7.5px/1 var(--ng-sans)!important; letter-spacing:.2em!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc>*:last-child:not(.al-pc-pic){grid-column:2!important; margin-bottom:22px!important}
+html body li.post.al3-post:not(.al3-is-sheet) .al-pc .al-pc-who, html body li.post.al3-post:not(.al3-is-sheet) .al-pc>div:last-child{justify-content:flex-start!important; text-align:left!important; border:0!important}
+
+html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right>.color, html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right table.color{display:block!important; max-width:none!important; margin:18px 0 0!important; padding:clamp(28px, 6vw, 70px) clamp(22px, 11%, 120px)!important; border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.94)!important; box-shadow:0 0 0 1px rgba(240,232,220,.05), 0 30px 60px -30px #000!important; outline:1px solid var(--ng-rule); outline-offset:-18px; color:var(--ng-ink)!important; font:500 15px/1.9 var(--ng-text)!important; text-align:justify; --text:var(--ng-ink); --text-strong:#0f0d0e; --muted:var(--ng-ink-3); --gold-text:#6c2a3a; --line:var(--ng-rule); --line2:var(--ng-rule-2)}
+html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color b, html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color strong{color:#0f0d0e!important}
+html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color i, html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color em{color:#55212f!important}
+html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color a{color:#6c2a3a!important}
+html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color img{filter:none}
+html body li.post .al3-pbar{border:0!important; background:none!important; font:400 8px/1 var(--ng-sans)!important; letter-spacing:.2em!important; text-transform:uppercase; color:#a59c93!important}
+html body li.post .al3-pbar *{font-family:var(--ng-sans)!important}
+
+/* ---------- i pannelli della piazza: fogli di carta ---------- */
+html body .bd-hall>div, html body .bd-hall>section{--panel:transparent; --panel2:rgba(255,255,255,.12); --panel3:rgba(255,255,255,.2); --tile:rgba(29,26,27,.08); --text:var(--ng-ink); --text-strong:#0f0d0e; --soft:var(--ng-ink-2); --muted:var(--ng-ink-3); --dim:var(--ng-ink-3); --faint:#8a8183; --line:var(--ng-rule); --line2:var(--ng-rule-2); --line3:rgba(29,26,27,.4); --gold-text:#6c2a3a; --acc:#6c2a3a; background:rgba(var(--ng-paper-rgb),.93)!important; border:0!important; border-radius:0!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 28px 50px -28px #000!important; color:var(--ng-ink)!important; clip-path:none!important}
+html body .bd-hall>div::before, html body .bd-hall>div::after{display:none!important}
+html body .bd-side>div{--panel:transparent; --text:var(--ng-ink); --text-strong:#0f0d0e; --muted:var(--ng-ink-3); --line:var(--ng-rule); --line2:var(--ng-rule-2); --gold-text:#6c2a3a; background:rgba(var(--ng-paper-rgb),.93)!important; border:0!important; border-radius:0!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 24px 44px -26px #000!important; color:var(--ng-ink)!important}
+html body .bd-hall>.bd-side{background:none!important; box-shadow:none!important}
+html body .bd-sh .bd-sh-k{font:700 8px/1.3 var(--ng-sans)!important; letter-spacing:.3em!important; color:var(--ng-ink-3)!important}
+html body .bd-sh h2{font:500 26px/1.05 var(--ng-cap)!important; font-style:normal!important; letter-spacing:.01em!important; text-transform:uppercase; color:var(--ng-ink)!important; -webkit-text-fill-color:currentColor!important}
+html body .bd-sh h2::after{background:var(--ng-rule-2)!important}
+html body .bd-hall .bd-not b, html body .bd-hall .bd-new-l b{font-family:var(--ng-cap)!important; text-transform:uppercase; letter-spacing:.03em}
+html body .bd-hall .bd-not time, html body .bd-hall .bd-not-s{border-radius:0!important; background:#141213!important; color:#e2cfa4!important; border-color:rgba(29,26,27,.3)!important}
+
+/* la Ninna Nanna e la mappa: pannelli d'inchiostro damascati */
+html body .bd-ninna, html body .bd-city{border:1px solid rgba(240,232,220,.06)!important; border-radius:0!important; background:radial-gradient(ellipse 60% 100% at 50% 0, rgba(var(--ng-wine-rgb),.4), transparent 70%), var(--ng-damask) 0 0 / 64px 64px, rgba(16,14,15,.94)!important; box-shadow:0 28px 54px -30px #000!important; clip-path:none!important}
+html body .bd-ninna::before, html body .bd-ninna::after{display:none!important}
+html body .bd-ninna>*{border-color:rgba(240,232,220,.07)!important}
+html body .bd-city .bd-sh h2, html body .bd-collegi-s .bd-sh h2{color:#ece6dd!important}
+html body .bd-city .bd-sh .bd-sh-k, html body .bd-collegi-s .bd-sh .bd-sh-k{color:#bcb4ab!important}
+html body .bd-sh.is-c h2{font-size:34px!important}
+
+/* i Collegi: archi di carta */
+html body .bd-collegi>*{--text:var(--ng-ink); --text-strong:#0f0d0e; --muted:var(--ng-ink-3); --soft:var(--ng-ink-2); --line:var(--ng-rule); --line2:var(--ng-rule-2); background:rgba(var(--ng-paper-rgb),.94)!important; color:var(--ng-ink)!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 26px 50px -28px #000!important}
+html body .bd-collegi h3, html body .bd-collegi b{font-family:var(--ng-cap)!important; font-style:normal!important; text-transform:uppercase; letter-spacing:.03em!important}
+
+/* ---------- risposta rapida, partner, piede ---------- */
+html body form.al3-qr, html body .al-partners{border-radius:0!important; border:1px solid rgba(240,232,220,.06)!important; background:rgba(16,14,15,.92)!important; box-shadow:0 26px 50px -30px #000!important; clip-path:none!important}
+html body .bd-foot{background:rgba(14,12,13,.92)!important; border-top:1px solid rgba(240,232,220,.07)!important}
+html body .bd-foot, html body .bd-foot a{font-family:var(--ng-sans)!important; letter-spacing:.14em}
+
+/* ---------- telefoni ---------- */
+@media (max-width: 760px){
+ html body .board .big_list:has(>li.wg-card){grid-template-columns:minmax(0,1fr)!important}
+ html body .board .big_list>li.wg-card{grid-template-columns:minmax(0,1fr)!important; grid-template-rows:140px auto auto!important}
+ html body .board .big_list>li.wg-card::after{grid-area:1 / 1 / 2 / 2!important}
+ html body .board .big_list>li.wg-card::before{grid-area:1 / 1 / 2 / 2!important; place-self:center start!important; margin-left:22px!important; width:84px!important; height:84px!important}
+ html body .board .big_list>li.wg-card .wg-card-title{grid-area:1 / 1 / 2 / 2!important; padding:0 18px 0 124px!important; text-align:left!important; font-size:22px!important}
+ html body .board .big_list>li.wg-card .wg-card-desc{grid-area:2 / 1 / 3 / 2!important; margin:18px 18px 0!important}
+ html body .board .big_list>li.wg-card .wg-card-bar{grid-area:3 / 1 / 4 / 2!important; padding:16px 22px 22px!important}
+ html body .board li.wg-cat-game .big_list>li.wg-card{grid-template-rows:150px auto auto auto!important}
+ html body .board li.wg-cat-game .big_list>li.wg-card .wg-card-title{grid-area:2 / 1 / 3 / 2!important; padding:0 0 10px!important; margin:50px 22px 0!important; font-size:32px!important}
+ html body .board li.wg-cat-game .big_list>li.wg-card .wg-card-desc{grid-area:3 / 1 / 4 / 2!important; margin:16px 22px 0!important}
+ html body .board li.wg-cat-game .big_list>li.wg-card .wg-card-bar{grid-area:4 / 1 / 5 / 2!important; padding:16px 22px 24px!important}
+ html body .wg-sec-head{grid-template-columns:minmax(0,1fr)!important; grid-template-rows:160px auto auto auto!important}
+ html body .wg-sec-head h2{grid-area:2 / 1 / 3 / 2!important; margin:48px 22px 0!important; font-size:32px!important}
+ html body .wg-sec-head p{grid-area:3 / 1 / 4 / 2!important; margin:16px 22px 0!important}
+ html body .wg-sec-head .wg-sec-meta{grid-area:4 / 1 / 5 / 2!important}
+ html body #bd-land .bd-quick{grid-template-columns:minmax(0,1fr)!important}
+ html body #bd-land .bd-alm>*, html body #bd-land .bd-alm-l>li{min-width:42%; border-left:0!important; border-top:1px solid var(--ng-rule)!important}
+ html body li.post.al3-post:not(.al3-is-sheet) .al-pc{grid-template-columns:110px minmax(0,1fr)!important; column-gap:18px!important; padding-right:16px!important}
+ html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name{margin-top:20px!important}
+ .ng-cap{width:160px; height:256px}
+}

@@ -10917,3 +10917,54 @@ var WG_CONFIG = {
   });
 })();
 
+/* =====================================================================
+   BELLADONNA - VERSIONE 2 "NOTTE DI CARTA": la capsula
+   Una cornice ovale con la tavola della belladonna (Koehler, 1887, pubblico dominio), un'orbita
+   sottile, due stelle e la luna di stanotte. Grande in homepage, piccola sopra il nome nelle altre
+   pagine. Il resto della versione 2 e' tutto nel CSS (in fondo a bd.css).
+   ===================================================================== */
+(function () {
+  "use strict";
+  var d = document;
+  function star(x, y, r, cls) {
+    return '<path class="o-star ' + cls + '" d="M' + x + " " + (y - r) + "C" + (x + r * 0.12) + " " + (y - r * 0.12) + " " + (x + r * 0.12) + " " + (y - r * 0.12) + " " + (x + r) + " " + y + "C" + (x + r * 0.12) + " " + (y + r * 0.12) + " " + (x + r * 0.12) + " " + (y + r * 0.12) + " " + x + " " + (y + r) + "C" + (x - r * 0.12) + " " + (y + r * 0.12) + " " + (x - r * 0.12) + " " + (y + r * 0.12) + " " + (x - r) + " " + y + "C" + (x - r * 0.12) + " " + (y - r * 0.12) + " " + (x - r * 0.12) + " " + (y - r * 0.12) + " " + x + " " + (y - r) + 'Z"/>';
+  }
+  /* la luna di stanotte: la stessa fase del lunario */
+  function moonPath(cx, cy, r) {
+    var syn = 29.530588853,
+      ref = Date.UTC(2000, 0, 6, 18, 14) / 864e5,
+      age = (((Date.now() / 864e5 - ref) % syn) + syn) % syn,
+      k = Math.cos((age / syn) * 2 * Math.PI),
+      waxing = age < syn / 2,
+      rx = Math.abs(k) * r,
+      top = cx + " " + (cy - r),
+      bot = cx + " " + (cy + r);
+    if (age < 1 || age > syn - 1) return '<circle class="o-moon" cx="' + cx + '" cy="' + cy + '" r="' + r + '" style="fill:none;stroke:#f0e8dc;stroke-width:1"/>';
+    var outer = "M" + top + " A" + r + " " + r + " 0 0 " + (waxing ? 1 : 0) + " " + bot,
+      inner = " A" + rx + " " + r + " 0 0 " + (waxing ? (k > 0 ? 0 : 1) : k > 0 ? 1 : 0) + " " + top;
+    return '<path class="o-moon" d="' + outer + inner + 'Z"/>';
+  }
+  function capsule(mini) {
+    var c = d.createElement("div");
+    c.className = "ng-cap" + (mini ? " is-mini" : "");
+    c.setAttribute("aria-hidden", "true");
+    c.innerHTML =
+      '<div class="ng-cap-in"></div>' +
+      '<svg class="ng-orbit" viewBox="0 0 300 150" preserveAspectRatio="none">' +
+      '<ellipse class="o-back" cx="150" cy="75" rx="146" ry="44" transform="rotate(-9 150 75)"/>' +
+      '<ellipse cx="150" cy="75" rx="146" ry="44" transform="rotate(-9 150 75)" stroke-dasharray="230 700" stroke-dashoffset="-400"/>' +
+      star(268, 40, 11, "s1") +
+      star(30, 118, 15, "s2") +
+      moonPath(84, 112, 6) +
+      "</svg>";
+    return c;
+  }
+  function run() {
+    var t = d.querySelector("#bd-land .bd-hero-t");
+    if (t && !t.querySelector(".ng-cap")) t.insertBefore(capsule(false), t.firstChild);
+    var h = d.querySelector(".container>h1.header.wg-hero>a, .container>.header>a");
+    if (h && !d.getElementById("bd-land") && !h.querySelector(".ng-cap")) h.insertBefore(capsule(true), h.firstChild);
+  }
+  if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", run);
+  else run();
+})();
