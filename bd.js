@@ -129,7 +129,7 @@ window.incRole = excSide;
 function olfChips(c) {
   c = c || {};
   var s = excSide(c),
-    a = [incYear(c), c.stilem ? (/collegio/i.test(c.stilem) ? c.stilem : "Collegio " + c.stilem) : ""].filter(Boolean);
+    a = [incYear(c)].filter(Boolean);
   if (!s && !a.length) return "";
   return (
     '<div class="olf-chips">' +
@@ -2137,7 +2137,7 @@ var WG_CONFIG = {
           })
           .join("");
       }
-      var hasTr = c.gadget;
+      var hasTr = c.gadget || c.cicatrici;
       if (mood.length || hasTr)
         h +=
           '<section class="ex-ds-band' + (mood.length ? "" : " no-mood") + (hasTr ? "" : " no-side") + '">' +
@@ -2151,7 +2151,7 @@ var WG_CONFIG = {
                 .join("") +
               "</div></div>"
             : "") +
-          (hasTr ? '<div class="ex-ds-side"><h3 class="al-box-h"><span>Armeria</span>Sempre con s&eacute;</h3><div class="ex-ds-traits"><div><span>Armi</span><p class="in-tags bd-tags">' + tags(c.gadget) + "</p></div></div></div>" : "") +
+          (hasTr ? '<div class="ex-ds-side"><h3 class="al-box-h"><span>Tasche</span>Sempre con s&eacute;</h3><div class="ex-ds-traits">' + (c.gadget ? '<div><span>Oggetti</span><p class="in-tags bd-tags">' + tags(c.gadget) + "</p></div>" : "") + (c.cicatrici ? '<div><span>Segni</span><p class="bd-marks">' + esc(c.cicatrici) + "</p></div>" : "") + "</div></div>" : "") +
           "</section>";
       /* racconto */
       var T = [
@@ -2188,7 +2188,7 @@ var WG_CONFIG = {
         '<span>Interpretato da <a href="' +
         esc(prof(mid)) +
         '"><b>' +
-        esc(pick(F, "interpretato da") || "") +
+        esc(pick(F, "interpretato da") || x.nick || "") +
         "</b></a></span>" +
         (volto ? "<span>Volto: <b>" + esc(volto) + "</b></span>" : "") +
         "<span>Sigillo: <b>il Consiglio della Noce</b></span>" +
@@ -2199,7 +2199,9 @@ var WG_CONFIG = {
       var tbl = one("tr.center > td.right table.color", li);
       if (!tbl || one(".al3-sheet", li)) return;
       li.classList.add("al-is-sheet", "al3-is-sheet");
-      var box = el("div", "al3-sheet-wrap", sheetHtml(sheetParse(tbl), mid));
+      var sx = sheetParse(tbl), nk = li.querySelector(".nick");
+      sx.nick = nk ? String(nk.textContent || "").replace(/\s+/g, " ").trim() : "";
+      var box = el("div", "al3-sheet-wrap", sheetHtml(sx, mid));
       tbl.parentNode.insertBefore(box, tbl);
       tbl.classList.add("al3-hide");
       tabs(box);
@@ -3517,7 +3519,7 @@ var WG_CONFIG = {
       if (facts.length) h += '<dl class="al-facts">' + facts.map(fact).join("") + "</dl>";
       var st = AL.statTiles(c, true);
       if (st) h += '<div class="al-me-sh">La magia</div>' + st;
-      if (c.gadget) h += '<div class="al-me-sh">Armi</div><p class="al-me-txt">' + esc(c.gadget) + "</p>";
+      if (c.gadget) h += '<div class="al-me-sh">Oggetti</div><p class="al-me-txt">' + esc(c.gadget) + "</p>";
       if (c.scuolam) h += '<div class="al-me-sh">Famiglio</div><p class="al-me-txt">' + esc(c.scuolam) + "</p>";
       if (c.citazione) h += '<blockquote class="al-me-q">' + esc(c.citazione) + "</blockquote>";
       h += '<div class="al-me-btns"><a class="al-btn" href="' + esc(sheet.href) + '">Apri la scheda</a></div>';

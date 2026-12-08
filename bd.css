@@ -5058,3 +5058,7 @@ html.wg-light .wg-card .wg-chips a{background:rgba(255,255,255,.7)!important; co
 .bd-hero-moon{right:9%!important; top:7%!important; width:min(128px, 13vw)!important}
 .bd-hero::before{background:linear-gradient(180deg, rgba(9,7,11,.55) 0%, rgba(9,7,11,0) 26%, rgba(9,7,11,.05) 55%, rgba(11,9,13,.97) 100%), linear-gradient(90deg, rgba(9,7,11,.9) 0%, rgba(9,7,11,.6) 38%, rgba(9,7,11,.1) 62%, transparent 72%)!important}
 .bd-dc-in h3{font:italic 500 34px/1 var(--f-display)!important; letter-spacing:0!important; text-transform:none!important}
+
+/* scheda: nelle tasche una stellina al posto del pugnale; i segni dello Sfinimento in corsivo */
+.bd-tags i::before{content:'\2726\00a0'!important; color:var(--gold-text)}
+.ex-ds-traits p.bd-marks{font:italic 400 16px/1.5 var(--f-quote); color:var(--muted)}
