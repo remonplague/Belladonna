@@ -1,0 +1,45 @@
+[i]A Belladonna non si tirano dadi. La magia si racconta: conta quello che la tua strega sa fare, quanto le costa e come la cambia. Questo capitolo spiega le regole che tutti rispettano, perché il gioco resti giusto per tutti.[/i]
+
+[b]Come funziona la magia[/b]
+Una strega non possiede la magia: la incanala. La magia è dappertutto, nell'aria, nell'acqua, nei muri vecchi delle case e nei luoghi dove si è pregato a lungo. La strega la sente, la raccoglie e le dà una forma.
+Non esistono formule obbligatorie. Si può incantare in italiano, in latino, in una lingua morta o in silenzio: conta l'intenzione. Una strega concentrata che vede chiaramente quello che vuole ottenere ha già fatto metà del lavoro. Molte usano un focus (una bacchetta, un anello, un mazzo di carte, un gessetto), ma nessun focus è necessario.
+In breve: puoi descrivere gli incantesimi come vuoi, purché restino dentro quello che la tua strega ha studiato.
+
+[b]L'Elemento: la prima affinità[/b]
+Ogni strega nasce vicina a un Elemento. La magia si manifesta tra i dieci e i quindici anni, quasi sempre con un incidente: una tenda che prende fuoco, una pioggia improvvisa, un vaso che si spacca. Il primo Elemento è quello che viene naturale; gli altri si possono imparare, ma costano fatica.
+[tabella: elementi]
+Nota: scudi semplici, piccole guarigioni, luce e calore minimi sono alla portata di ogni strega, qualunque sia il suo Elemento.
+
+[b]L'Arte: la seconda affinità[/b]
+Durante il secondo anno allo Studio, nella stanza senza magia sotto la Torre dell'Osservatorio, ogni strega scopre la sua Arte: una forma di magia complessa, nata con lei ma rimasta addormentata. Le Arti sono sette, una per ogni frammento della Sovrana.
+[tabella: arti]
+Attenzione: chi è al primo anno non ha ancora un'Arte. Nella scheda scrivi "Arte: da scoprire", oppure scegli insieme allo staff come e quando si manifesterà.
+
+[b]Gli incantesimi caratteristici[/b]
+Ogni Arte ha alcuni incantesimi che i suoi praticanti conoscono meglio di chiunque altro. Non sono gli unici possibili: sono quelli che definiscono la tua strega. Nella scheda puoi sceglierne fino a tre dalla tua Arte, quattro dal terzo anno in poi; basta scrivere il nome, la skin aggiunge da sola effetto e frequenza.
+[tabella: incantesimi]
+Consiglio: "Una volta per giocata" vuol dire una volta in tutta la giocata, non a ogni post.
+
+[b]Il famiglio[/b]
+All'inizio degli studi ogni strega evoca un famiglio: uno spirito della natura che prende la forma di un animale e decide di restare. Gatti, corvi, falene, rospi, volpi, serpenti piccoli: animali che non diano nell'occhio ai Dormienti. Il famiglio parla alla sua strega con immagini e frasi semplici, la segue quasi ovunque e rende la sua magia più stabile.
+- Un famiglio per strega. Chi pratica l'Evocazione può averne un secondo dal quarto anno.
+- Il famiglio non muore di vecchiaia, ma può essere ferito o spezzato. Perderlo è una delle cose peggiori che possano capitare a una strega.
+- Gli Occhi Aperti non hanno famigli, ma molti hanno un animale che ha deciso di adottarli lo stesso.
+
+[b]Lo Sfinimento: il prezzo[/b]
+La magia è un muscolo. Usarla poco la indebolisce; usarla troppo, troppo in fretta o oltre le proprie capacità sfinisce. Una strega sfinita trema, ha le labbra fredde, sente un ronzio nelle orecchie e non riesce a incantare nemmeno una candela. Si riprende dormendo e mangiando, di solito in un giorno.
+Chi insiste anche quando è sfinita rischia di più: il naso che sanguina, ricordi che si perdono, una ciocca di capelli bianchi, un incantesimo che esce rovesciato. Questi segni restano. Nella scheda si scrivono alla voce Segni.
+Esempio: Mireille apre una Soglia senza conoscere bene la porta dall'altra parte. Ci riesce, ma arriva a Lisbona con la febbre e una ciocca bianca sulla tempia. La ciocca resta.
+
+[b]Quello che la magia non può fare[/b]
+Queste regole valgono per tutti, staff compreso. Valgono anche per i frammenti della Sovrana.
+- Non si torna dalla morte. Si può parlare con i morti, non riportarli indietro.
+- Non si tocca il tempo. Viaggiare nel tempo, fermarlo o riavvolgerlo è impossibile e proibito.
+- Non si crea dal nulla. Ogni cosa incantata nasce da qualcos'altro. Chi prova a farlo paga un prezzo terribile, e lo paga davvero.
+- Non si entra in una mente senza permesso. Leggere i pensieri, cambiare i ricordi o i sentimenti di qualcuno senza il suo consenso è un crimine, e in gioco serve il consenso di chi interpreta l'altro personaggio.
+- Non si usa la magia sui Dormienti per approfittarne. Un incantesimo per farsi abbassare l'affitto è un reato, per il Consiglio.
+Importante: usare la magia per fare del male resta fare del male. Un omicidio con un incantesimo è un omicidio.
+
+[b]I sigilli[/b]
+I segni tracciati con l'Arte delle Rune hanno nomi antichi. Sono gli stessi che vedi sulle sezioni del forum. Chi pratica le Rune può scrivere nella scheda, alla voce Sigilli, quelli che usa più spesso.
+[tabella: sigilli]

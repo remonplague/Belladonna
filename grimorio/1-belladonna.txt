@@ -1,0 +1,54 @@
+[i]Una città che non compare sulle mappe, un lago, uno Studio sul colle e una Ninna Nanna da cantare prima del Solstizio. Questo capitolo racconta dove si gioca e che cosa sta succedendo. È lungo, ma ogni paragrafo ti risparmia una domanda.[/i]
+
+[b]Una città che non compare sulle mappe[/b]
+Belladonna è una cittadina di streghe nascosta in una valle tra i monti, attorno a un lago scuro e profondo. Non compare su nessuna mappa dei Dormienti, e chi prova a disegnarla scopre dopo un mese che le strade sono cambiate. Ci vivono poco più di quattromila persone: streghe, le loro famiglie, chi lavora allo Studio, chi tiene bottega e chi è venuto per restare una stagione ed è rimasto una vita.
+Il borgo è fatto di vicoli in salita, insegne di ferro battuto e finestre accese fino a tardi. In piazza cresce un noce vecchio di cinque secoli. Sul colle c'è lo Studio, l'università dove le giovani streghe imparano a non bruciare la casa. Dietro il lago comincia il bosco, e dietro il bosco i monti.
+In breve: Belladonna è il cuore del gioco. Il resto del mondo esiste, e ci si arriva in un attimo, ma è qui che si vive.
+
+[b]La Ninna Nanna e i Dormienti[/b]
+Quattro secoli fa, dopo i roghi, le streghe d'Europa decisero di sparire. Non con un muro o con un esercito, ma con un canto: la Ninna Nanna, un incantesimo immenso che tiene addormentata la parte del mondo che non sa fare magia. Chi la ascolta senza saperlo non vede più gli incantesimi: una candela che si accende da sola gli sembra un riflesso, una scopa in volo un uccello.
+Le streghe chiamano queste persone i Dormienti. Non c'è disprezzo nel nome: molti Dormienti sono amici, genitori, fidanzati. Semplicemente dormono, e la Ninna Nanna li tiene al sicuro tanto quanto tiene al sicuro le streghe.
+Chi nasce in una famiglia di streghe senza poteri può comunque vedere: basta una goccia di belladonna incantata negli occhi, un rimedio antico quanto la Ninna Nanna. Chi la usa ogni sera diventa un Occhio Aperto. La città prende il nome proprio da quelle gocce.
+Importante: la Ninna Nanna non è eterna. Ogni anno, la notte del Solstizio d'inverno, qualcuno deve cantarla di nuovo. Se non succede, i Dormienti cominciano a svegliarsi.
+
+[b]La Sovrana e i sette frammenti[/b]
+Da più di sessant'anni a cantare la Ninna Nanna era la Sovrana di Belladonna, Ottavia Sereni: la strega più potente della città, capo del Consiglio, una donna che nessuno ricorda giovane. Ogni Solstizio saliva sul campanile a mezzanotte e cantava, e il mondo continuava a dormire.
+La notte di Ognissanti del 2027 l'hanno trovata morta nel suo giardino, seduta sulla panchina sotto il glicine, con gli occhi aperti e una carta dei tarocchi in mano: il Matto. Nessuna ferita, nessun veleno trovato. Il suo potere non è passato a un'erede, come vuole la tradizione: si è spezzato in sette frammenti, uno per ogni Arte, ed è finito dentro sette streghe di Belladonna.
+Nessuno sa con certezza chi siano. Qualcuno ha cominciato a sentire cose che prima non sentiva; qualcun altro ha paura di essere cercato. Chi riunisce i frammenti potrà cantare la Ninna Nanna. O spegnerla per sempre.
+Nota: in homepage la Ninna Nanna mostra i frammenti ritrovati e quante notti mancano al Solstizio. Lo staff li aggiorna seguendo la trama.
+
+[b]Lo Studio e i quattro Collegi[/b]
+Lo Studio è l'università di Belladonna: chiostri, torri, una biblioteca illuminata solo da candele e serre piene di piante che non si toccano a mani nude. Accoglie streghe maggiorenni da tutto il mondo per quattro anni di studi, più i corsi superiori per chi vuole insegnare o fare ricerca.
+Al primo giorno ogni matricola si siede davanti alla Rettrice, che le stende tre carte e le assegna un Collegio. I Collegi sono le case dove si dorme, si studia e si litiga: ognuno ha la sua ala, i suoi colori, le sue vecchie rivalità.
+[tabella: collegi]
+Nota: anche chi non è studente può avere un Collegio, quello in cui ha studiato da giovane. Docenti e diplomati lo scrivono nella scheda.
+
+[b]I luoghi[/b]
+- Lo Studio: l'università sul colle, con il Chiostro, la Biblioteca delle Candele, le Serre dei veleni, l'Aula degli Specchi e la Torre dell'Osservatorio.
+- Il Borgo: Piazza della Noce, il Caffè Mandorla, la Bottega delle Candele, la Libreria Il Segnalibro, la Locanda del Gatto Nero e il Palazzo del Consiglio.
+- Il Lungolago: la passeggiata sull'acqua, le darsene, le case con le barche legate alla porta e la stazione del Notturno.
+- Il Bosco: sentieri, felci, le capanne delle streghe di siepe e la Radura della Luna. Nelle notti di luna piena è chiuso con una barriera.
+- Il Mercato di Mezzanotte: tra la campana di mezzanotte e il primo gallo, i vicoli dietro la piazza si riempiono di bancarelle.
+- Il Colle dei Lumini: il cimitero sulla collina, dove qualcuno accende ogni sera migliaia di lumini. Lì la Soglia è più sottile.
+- L'Oltre: l'isola nella nebbia al centro del lago, la porta verso il paese delle creature che donarono la magia alle prime streghe. Si va solo durante gli eventi.
+- Le Cripte sigillate: prigioni d'incantesimi sotto il colle. Si scende solo con lo staff.
+Consiglio: la mappa in homepage mostra i luoghi e le giocate aperte in ognuno. Cliccali.
+
+[b]Come si arriva, e come si parte[/b]
+Belladonna non ha strade che portino fuori. Ci si arriva in due modi.
+- Il Notturno: un treno che passa da qualsiasi stazione del mondo a mezzanotte meno un minuto, sul binario che non c'è. Chi ha il biglietto lo vede; gli altri sentono solo un fischio lontano.
+- Le Soglie: porte qualsiasi con un battente d'ottone a forma di fiore di belladonna. Chi conosce il nome della porta dall'altra parte può attraversarle. Le Soglie registrate sono custodite dal Consiglio; quelle non registrate sono illegali e spesso pericolose.
+Esempio: una studentessa di Lisbona torna a casa per il fine settimana dalla Soglia della Libreria Il Segnalibro, ed è in cucina da sua madre in un passo.
+
+[b]Il Consiglio della Noce e la Ronda[/b]
+Belladonna è governata dal Consiglio della Noce: sette seggi, uno per ogni Arte, più la Sovrana che lo presiede. Ora la sedia più alta è vuota, e i sei consiglieri rimasti non sono d'accordo su niente, tranne che sul fatto che qualcuno deve cantare.
+Il Consiglio scrive le leggi della città, custodisce le Soglie, autorizza le gocce di belladonna per gli Occhi Aperti e tiene sigillate le Cripte. La Rettrice dello Studio, Livia Corvo, siede accanto ai consiglieri senza diritto di voto, e tutti sanno che conta più di molti di loro.
+Di notte la città è sorvegliata dalla Ronda: streghe e Occhi Aperti con una lanterna e un segno tracciato sul polso, che camminano per i vicoli finché la luce non torna. Cercano incantesimi andati storti, creature uscite dal bosco, Dormienti finiti dove non dovevano. Da Ognissanti le ronde sono raddoppiate.
+Importante: la Sovrana, i consiglieri e la Rettrice sono personaggi dello staff. I vostri personaggi possono lavorare per loro, odiarli o volerne prendere il posto, ma non interpretarli.
+
+[b]Il calendario[/b]
+Il gioco si svolge nel 2027: il giorno e il mese sono quelli di oggi, l'anno è uno in più. La Sovrana è morta la notte di Ognissanti; il Solstizio d'inverno, il 21 dicembre, è la notte in cui la Ninna Nanna deve essere cantata.
+- Lo Studio: il primo semestre va da settembre a gennaio, il secondo da febbraio a giugno. L'estate è libera.
+- Il Ballo del Solstizio: nella sala grande dello Studio, la notte più lunga dell'anno.
+- La Notte delle Lanterne: a ottobre, quando il lago si riempie di luci per i morti dell'anno.
+- Le notti di luna piena: il Bosco si chiude e i Lunatici restano fuori città.

@@ -1,0 +1,64 @@
+[i]Come si scrive una scheda: copia il modello, compila i campi, apri una discussione in Schede in revisione. Lo staff la legge e, se va bene, la sposta in Schede approvate.[/i]
+
+[b]Prima di cominciare[/b]
+- Leggi tutto il Grimorio: sono cinque capitoli, e ognuno ti risparmia una domanda.
+- Prenota il volto in Prestavolti.
+- Scegli la natura del personaggio. Per un Notturno o un personaggio con più di cento anni, parlane prima con lo staff.
+
+[b]I campi[/b]
+Ogni campo si scrive su una riga, così: nome del campo, due punti, valore. La skin legge le righe da sola e costruisce la pagina della scheda: il ritratto sotto l'arco, i dati in colonna, la magia, gli incantesimi e la moodboard.
+- Nome: nome e cognome.
+- Ritratto: l'indirizzo di un'immagine (verticale, almeno 400 pixel di larghezza).
+- Volto: il prestavolto, come l'hai prenotato.
+- Natura: Strega, Occhio Aperto, Lunatico o Notturno.
+- Elemento: Fuoco, Acqua, Aria o Terra (gli Occhi Aperti lo lasciano vuoto).
+- Arte: Arcani, Rune, Erbe e veleni, Incanti, Sogno, Evocazione, Soglia, oppure "da scoprire".
+- Collegio: Mandragora, Digitale, Cicuta o Aconito.
+- Anno: 1, 2, 3, 4, oppure "Laureata", "Docente" e così via.
+- Famiglio: il nome e, tra parentesi, l'animale. Per esempio: Bruma (civetta).
+- Incantesimi: fino a tre incantesimi caratteristici della tua Arte, separati da virgole (quattro dal terzo anno).
+- Sigilli: solo per chi pratica le Rune.
+- Segni: i segni lasciati dallo Sfinimento, se ce ne sono.
+- Citazione: una frase che lo racconta.
+- Moodboard: da tre a nove indirizzi di immagini, separati da spazi.
+Nota: i campi vuoti non compaiono. Puoi lasciare fuori quello che non serve.
+
+[b]Il racconto[/b]
+Dopo i campi, le parti del racconto: ognuna comincia con il suo titolo in grassetto su una riga da solo. Aspetto, Carattere, Storia, Segreti e Legami. Non c'è un minimo di righe: scrivi quello che serve per conoscerlo.
+Consiglio: nei Segreti puoi scrivere quello che il personaggio non dice a nessuno. Ricorda però che la scheda è pubblica: un segreto che deve conoscere solo lo staff si manda in privato.
+
+[b]Il modello[/b]
+[code]Nome:
+Ritratto:
+Volto:
+Soprannome:
+Natura:
+Elemento:
+Arte:
+Collegio:
+Anno:
+Famiglio:
+Famiglia:
+Ruolo:
+Età:
+Dimora:
+Incantesimi:
+Sigilli:
+Oggetti:
+Citazione:
+Moodboard:
+
+[b]Aspetto[/b]
+
+
+[b]Carattere[/b]
+
+
+[b]Storia[/b]
+
+
+[b]Segreti[/b]
+
+
+[b]Legami[/b]
+[/code]
