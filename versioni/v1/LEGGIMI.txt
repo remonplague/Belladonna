@@ -1,0 +1,16 @@
+BELLADONNA - VERSIONE 1 ("Candela e Magnolia", viola e oro)
+Salvata l'8 dicembre 2026, prima del restyling ispirato a Northgard.
+
+Questa versione e' il commit 683a9d5db10879431ea026427638a4d6ac14d73b del repository.
+I file restano raggiungibili per sempre su jsDelivr a quell'indirizzo:
+https://cdn.jsdelivr.net/gh/remonplague/Belladonna@683a9d5db10879431ea026427638a4d6ac14d73b/bd.js
+https://cdn.jsdelivr.net/gh/remonplague/Belladonna@683a9d5db10879431ea026427638a4d6ac14d73b/bd.css
+
+PER TORNARE A QUESTA VERSIONE
+Pannello di ForumFree > Grafica > Codice HTML > riquadro 1 ("in cima"):
+sostituire il codice del commit (le quattro volte in cui compare dopo "Belladonna@")
+con 683a9d5db10879431ea026427638a4d6ac14d73b e salvare. Nient'altro: gli altri riquadri
+e il CSS di ForumFree non cambiano tra le due versioni.
+
+Qui accanto ci sono anche le copie dei file (bd.js, bd.css, bd-boot.js) e della homepage
+(riquadro 3), per sicurezza.
