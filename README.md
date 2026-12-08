@@ -82,5 +82,11 @@ Una modifica qui diventa visibile sul forum solo quando si scrive il codice del 
 - Le pubblicità e i crediti di ForumFree non vengono toccati.
 - Ambientazione originale: nessun testo di altri manuali o romanzi copiato.
 - Foto da Unsplash (licenza Unsplash).
+- La tavola della belladonna nella capsula: Hermann Adolf Koehler, *Medizinal-Pflanzen* (1887), pubblico dominio, da Wikimedia Commons.
+
+## Versioni
+
+- **Versione 2 "Notte di carta"** (in uso): fondo fotografico velato di seppia, testate d'inchiostro damascate, fogli di carta, titoli in maiuscolo, la capsula con la belladonna. Lo strato "NOTTE DI CARTA" è in fondo a `bd.css`, la capsula in fondo a `bd.js`.
+- **Versione 1 "Candela e Magnolia"** (viola e oro): commit `683a9d5db10879431ea026427638a4d6ac14d73b`. Per tornarci basta rimettere quel codice nel riquadro 1 dell'HTML di ForumFree: istruzioni e copie in `versioni/v1/`.
 
 Codice di Skylark. Tutti i diritti riservati.
