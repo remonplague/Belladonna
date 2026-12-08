@@ -5125,7 +5125,7 @@ html.wg-light body .wg-topbar{--text:#d8d2ca; --text-strong:#f0ebe3; --soft:#c3b
 html.wg-light body .wg-topbar ul.right>li.wg-nav>a, html.wg-light body .wg-topbar ul.left>li>a, html.wg-light body .wg-topbar .bd-word{color:#d8d2ca!important}
 
 /* ---------- la capsula: la tavola della belladonna in una cornice ovale, con un'orbita e due stelle ---------- */
-.ng-cap{position:relative; width:212px; height:340px; margin:0 auto 26px; isolation:isolate}
+.ng-cap{position:relative; flex:none!important; width:212px; height:340px; margin:0 auto 26px; isolation:isolate}
 .ng-cap-in{position:absolute; inset:0; border-radius:999px; overflow:hidden; border:7px solid #0d0b0c; box-shadow:0 0 0 1px rgba(240,232,220,.12), 0 30px 60px -20px rgba(0,0,0,.85), 0 0 70px -10px rgba(var(--ng-gilt-rgb),.25); background:#d9c7b6}
 .ng-cap-in::before{content:''; position:absolute; inset:-4%; background:var(--ng-cap-img) 50% 22% / 128% auto no-repeat; filter:var(--ng-tone); transform:scale(1.02); transition:transform 6s ease}
 .ng-cap:hover .ng-cap-in::before{transform:scale(1.08)}
@@ -5152,7 +5152,7 @@ html body #bd-land .bd-k span+span::before{content:'|'; margin-right:14px; opaci
 html body #bd-land .bd-wm{order:1; margin:0!important; font:400 clamp(54px, 9vw, 104px)/.95 var(--ng-disp)!important; font-style:normal!important; text-transform:uppercase; letter-spacing:.06em!important; color:#ece6dd!important; background:none!important; -webkit-text-fill-color:currentColor!important; text-shadow:0 0 28px rgba(240,232,220,.28), 0 2px 0 rgba(0,0,0,.4)!important}
 html body #bd-land .bd-wm::before, html body #bd-land .bd-wm::after{display:none!important}
 html body #bd-land .bd-sub{order:2; margin:14px 0 0!important; font:600 15px/1.3 var(--ng-cap)!important; font-style:normal!important; letter-spacing:.3em!important; text-transform:uppercase; color:#e4ddd3!important; text-shadow:0 0 14px rgba(240,232,220,.4)}
-html body #bd-land .bd-lede{order:4; max-width:640px!important; margin:26px auto 0!important; font:400 15px/1.75 var(--ng-text)!important; color:#cfc7bd!important; text-align:center!important}
+html body #bd-land .bd-lede{order:4; max-width:640px!important; margin:26px auto 0!important; font:400 15px/1.75 var(--ng-text)!important; color:#d6cec4!important; text-align:center!important; text-shadow:0 1px 3px #000, 0 0 18px rgba(0,0,0,.85)}
 html body #bd-land .bd-cta{order:5; justify-content:center!important; gap:10px!important; margin:28px 0 0!important}
 html body #bd-land .bd-btn{height:auto!important; padding:13px 20px!important; border:1px solid rgba(240,232,220,.1)!important; border-radius:0!important; background:rgba(22,19,20,.9)!important; box-shadow:0 10px 24px -12px #000!important; font:700 9px/1 var(--ng-sans)!important; letter-spacing:.3em!important; color:#c9c1b7!important; text-shadow:none!important; clip-path:none!important}
 html body #bd-land .bd-btn.is-main{background:var(--ng-wine)!important; border-color:rgba(var(--ng-gilt-rgb),.35)!important; color:#efe6d6!important}
@@ -5237,7 +5237,7 @@ html body .board li.wg-cat-game .big_list>li.wg-card .wg-last-title{font:600 13p
 /* ---------- le pagine interne: la testata e' un frontespizio piccolo ---------- */
 html body .container>.header, html body h1.header.wg-hero{min-height:0!important; height:auto!important; margin:0!important; padding:46px 20px 26px!important; background:none!important; border:0!important; box-shadow:none!important; text-align:center!important; overflow:visible!important}
 html body .container>.header::before, html body .container>.header::after, html body h1.header.wg-hero::before, html body .header .wg-hero-art{display:none!important}
-html body .container>.header a{display:flex!important; flex-direction:column; align-items:center; gap:10px; text-decoration:none}
+html body .container>.header a, html body:not(#board) .container>.header a{position:relative!important; inset:auto!important; height:auto!important; display:flex!important; flex-direction:column; align-items:center; gap:10px; padding:0!important; text-decoration:none}
 html body .container>.header a::before{display:none!important}
 html body .container>.header a>span:not(.wg-tagline){font:400 clamp(40px, 6vw, 62px)/1 var(--ng-disp)!important; font-style:normal!important; text-transform:uppercase!important; padding:0!important; letter-spacing:.07em!important; color:#ece6dd!important; text-shadow:0 0 24px rgba(240,232,220,.25)!important; background:none!important; -webkit-text-fill-color:currentColor!important}
 html body .container>.header .wg-tagline{font:700 8.5px/1 var(--ng-sans)!important; font-style:normal!important; letter-spacing:.34em!important; text-transform:uppercase; color:#cfc8bf!important}
@@ -5293,11 +5293,11 @@ html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc .olf-chips span, html
 html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc>*:last-child:not(.al-pc-pic){grid-column:2!important; margin-bottom:22px!important}
 html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc .al-pc-who, html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc>div:last-child{justify-content:flex-start!important; text-align:left!important; border:0!important}
 
-html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right>.color, html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right table.color{display:block!important; max-width:none!important; margin:18px 0 0!important; padding:clamp(28px, 6vw, 70px) clamp(22px, 11%, 120px)!important; border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.94)!important; box-shadow:0 0 0 1px rgba(240,232,220,.05), 0 30px 60px -30px #000!important; outline:1px solid var(--ng-rule); outline-offset:-18px; color:var(--ng-ink)!important; font:500 15px/1.9 var(--ng-text)!important; text-align:justify; --text:var(--ng-ink); --text-strong:#0f0d0e; --muted:var(--ng-ink-3); --gold-text:#6c2a3a; --line:var(--ng-rule); --line2:var(--ng-rule-2)}
-html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color b, html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color strong{color:#0f0d0e!important}
-html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color i, html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color em{color:#55212f!important}
-html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color a{color:#6c2a3a!important}
-html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color img{filter:none}
+html body#topic .topic.al3-game li.post.al3-post:not(.al3-is-sheet) tr.center>td.right>.color:not(:has(.bd-man)), html body#topic .topic.al3-game li.post.al3-post:not(.al3-is-sheet) tr.center>td.right table.color:not(:has(.bd-man)){display:block!important; max-width:none!important; margin:18px 0 0!important; padding:clamp(28px, 6vw, 70px) clamp(22px, 11%, 120px)!important; border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.94)!important; box-shadow:0 0 0 1px rgba(240,232,220,.05), 0 30px 60px -30px #000!important; outline:1px solid var(--ng-rule); outline-offset:-18px; color:var(--ng-ink)!important; font:500 15px/1.9 var(--ng-text)!important; text-align:justify; --text:var(--ng-ink); --text-strong:#0f0d0e; --muted:var(--ng-ink-3); --gold-text:#6c2a3a; --line:var(--ng-rule); --line2:var(--ng-rule-2)}
+html body#topic .topic.al3-game li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color:not(:has(.bd-man)) b, html body#topic .topic.al3-game li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color:not(:has(.bd-man)) strong{color:#0f0d0e!important}
+html body#topic .topic.al3-game li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color:not(:has(.bd-man)) i, html body#topic .topic.al3-game li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color:not(:has(.bd-man)) em{color:#55212f!important}
+html body#topic .topic.al3-game li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color:not(:has(.bd-man)) a{color:#6c2a3a!important}
+html body#topic .topic.al3-game li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color:not(:has(.bd-man)) img{filter:none}
 html body#topic li.post .al3-pbar{border:0!important; background:none!important; font:400 8px/1 var(--ng-sans)!important; letter-spacing:.2em!important; text-transform:uppercase; color:#a59c93!important}
 html body#topic li.post .al3-pbar *{font-family:var(--ng-sans)!important}
 
@@ -5403,5 +5403,5 @@ html body .bd-hall .bd-new-l b+span, html body .bd-hall .bd-new-l [style*="--vc"
  html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc{grid-template-columns:110px minmax(0,1fr)!important; column-gap:18px!important; padding-right:16px!important}
  html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc-name{margin-top:20px!important}
  .ng-cap{width:160px; height:256px}
- html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right>.color, html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right table.color{text-align:left!important; outline-offset:-10px}
+ html body#topic .topic.al3-game li.post.al3-post:not(.al3-is-sheet) tr.center>td.right>.color:not(:has(.bd-man)), html body#topic .topic.al3-game li.post.al3-post:not(.al3-is-sheet) tr.center>td.right table.color:not(:has(.bd-man)){text-align:left!important; outline-offset:-10px}
 }
