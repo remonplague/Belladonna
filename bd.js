@@ -428,7 +428,7 @@ var WG_CONFIG = {
     specchio: ["Specchio", "Vedere un altro volto", "M20 4c6 0 10 5 10 11s-4 11-10 11-10-5-10-11S14 4 20 4zM20 26v9M15 35h10M15 12c1-3 3-4 5-4"],
     falena: ["Falena", "Ciò che cerca la luce", "M20 10v22M20 14c-4-6-14-6-14 2 0 6 8 6 14 2M20 14c4-6 14-6 14 2 0 6-8 6-14 2M20 22c-3 2-8 6-6 10 2 2 5 0 6-4M20 22c3 2 8 6 6 10-2 2-5 0-6-4M18 8l-2-3M22 8l2-3"],
     torre: ["Torre", "Lo Studio sul colle", "M13 36V15l7-9 7 9v21zM9 36h22M18 21h4M18 28h4"],
-    noce: ["Noce", "La piazza e le radici", "M20 36V22M20 26l-5-5M20 24l5-5M11 17a9 9 0 1 1 18 0c0 4-4 7-9 7s-9-3-9-7z"],
+    noce: ["Noce", "La piazza e le radici", "M20 36V20M20 27l-6-5M20 24l6-6M20 20l-4-6M20 20l4-7M8 18c0-7 5-12 12-12s12 5 12 12c0 5-4 8-8 8h-8c-4 0-8-3-8-8zM14 36h12"],
     onda: ["Onda", "Il lago e il Notturno", "M4 16c4-4 8-4 12 0s8 4 12 0 8-4 8-4M4 24c4-4 8-4 12 0s8 4 12 0 8-4 8-4M4 32c4-4 8-4 12 0s8 4 12 0 8-4 8-4"],
     foglia: ["Foglia", "Il bosco e la luna piena", "M7 33C7 17 17 8 33 7c0 15-9 26-26 26zM7 33l15-15M15 25h6M20 20v-5"],
     carta: ["Carta", "Il prezzo del Mercato", "M11 5h18v30H11zM15 9h10v22H15zM20 14l3 6-3 6-3-6z"],
@@ -4111,7 +4111,7 @@ var WG_CONFIG = {
       if (!hub || hub.getAttribute("data-wg")) return;
       hub.setAttribute("data-wg", "1");
       var tabs = [
-          ["tag", "tag", "Tagboard"],
+          ["tag", "tag", "Sussurri"],
           ["forum", "chat", "Forum"],
           ["gdr", "sword", "GDR"],
         ],
@@ -9079,7 +9079,7 @@ var WG_CONFIG = {
       k = Math.cos(f * 2 * Math.PI),
       wax = f < 0.5,
       rx = Math.abs(k) * 9,
-      p = i === 0 ? "" : i === 4 ? "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18z" : wax ? "M12 3a9 9 0 0 1 0 18a" + rx + " 9 0 0 " + (k > 0 ? 1 : 0) + " 0-18z" : "M12 3a9 9 0 0 0 0 18a" + rx + " 9 0 0 " + (k > 0 ? 0 : 1) + " 0-18z";
+      p = i === 0 ? "" : i === 4 ? "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18z" : wax ? "M12 3a9 9 0 0 1 0 18a" + rx + " 9 0 0 " + (k > 0 ? 0 : 1) + " 0-18z" : "M12 3a9 9 0 0 0 0 18a" + rx + " 9 0 0 " + (k > 0 ? 1 : 0) + " 0-18z";
     return '<svg viewBox="0 0 24 24" class="' + (cls || "") + '" aria-hidden="true"><circle cx="12" cy="12" r="9" class="m-d"/>' + (p ? '<path class="m-l" d="' + p + '"/>' : "") + "</svg>";
   }
   function band() {
@@ -9465,7 +9465,7 @@ var WG_CONFIG = {
     var k = Math.cos(f * 2 * Math.PI),
       wax = f < 0.5,
       rx = Math.abs(k) * 9;
-    var path = wax ? "M12 3a9 9 0 0 1 0 18a" + rx + " 9 0 0 " + (k > 0 ? 1 : 0) + " 0-18z" : "M12 3a9 9 0 0 0 0 18a" + rx + " 9 0 0 " + (k > 0 ? 0 : 1) + " 0-18z";
+    var path = wax ? "M12 3a9 9 0 0 1 0 18a" + rx + " 9 0 0 " + (k > 0 ? 0 : 1) + " 0-18z" : "M12 3a9 9 0 0 0 0 18a" + rx + " 9 0 0 " + (k > 0 ? 1 : 0) + " 0-18z";
     box.forEach(function (b) {
       qa("[data-moon]", b).forEach(function (x) {
         var k2 = attr(x, "data-moon");
@@ -9835,7 +9835,7 @@ var WG_CONFIG = {
       "</g>" +
       '<circle class="m-glow" cx="300" cy="190" r="80" fill="url(#bd-glowg)" pointer-events="none"/><circle class="m-glow is-b" cx="580" cy="240" r="70" fill="url(#bd-glowg)" pointer-events="none"/>' +
       '<g class="m-lbls" pointer-events="none"><text class="m-lbl is-sea" x="470" y="520">IL LAGO</text><text class="m-lbl is-out" x="60" y="70">I MONTI</text><text class="m-lbl is-out" x="830" y="60">I MONTI</text>' +
-      '<text class="m-lbl" x="250" y="250">LO STUDIO</text><text class="m-lbl" x="560" y="300">IL BORGO</text><text class="m-lbl" x="850" y="190">IL BOSCO</text><text class="m-lbl" x="110" y="560">IL COLLE</text><text class="m-lbl" x="520" y="660">IL LUNGOLAGO</text></g>' +
+      '</g>' +
       "</svg>"
     );
   }
@@ -10125,9 +10125,14 @@ var WG_CONFIG = {
     if (!h || h.getAttribute("data-on")) return;
     h.setAttribute("data-on", "1");
     var t = nyNow(),
-      k = t.m * 100 + t.d,
-      SEA = k >= 1121 || k < 220 ? "neve" : k < 521 ? "petali" : k < 822 ? "lucciole" : "foglie";
+      SEA = t.m === 11 || t.m < 2 ? "neve" : t.m < 5 ? "petali" : t.m < 8 ? "lucciole" : "foglie";
     h.setAttribute("data-season", SEA);
+    var mo = q(".bd-hero-moon", h);
+    if (mo) {
+      var ph = moonPhaseIdx();
+      mo.innerHTML = phaseSvg(ph);
+      mo.classList.add("ph-" + ph);
+    }
     var tx = 0.66,
       ty = 0.4,
       x = tx,
@@ -10289,11 +10294,11 @@ var WG_CONFIG = {
      - un blocco [code] diventa un modello con il tasto Copia.
      ===================================================================== */
   var MANUAL = [
-    ["0", "Belladonna", "La città, la Ninna Nanna e la Sovrana"],
-    ["0", "La magia", "Elementi, Arti, famigli e limiti"],
-    ["0", "Chi vive a Belladonna", "Nature, Collegi e ruoli"],
-    ["0", "Regolamento", "Come si gioca insieme"],
-    ["0", "La scheda", "Come si scrive, con il modello"],
+    ["81309947", "Belladonna", "La città, la Ninna Nanna e la Sovrana"],
+    ["81309945", "La magia", "Elementi, Arti, famigli e limiti"],
+    ["81309944", "Chi vive a Belladonna", "Nature, Collegi e ruoli"],
+    ["81309943", "Regolamento", "Come si gioca insieme"],
+    ["81309942", "La scheda", "Come si scrive, con il modello"],
   ];
   var TU_M = { sempre: "Sempre", scena: "Una volta per scena", giocata: "Una volta per giocata", rituale: "Con un rituale", luna: "Solo di notte" };
   var RETAGGI = [
