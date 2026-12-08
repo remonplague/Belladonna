@@ -5099,7 +5099,7 @@ html.wg-light .wg-card .wg-chips a{background:rgba(255,255,255,.7)!important; co
  --f-title:'Arimo', Arial, sans-serif; --f-caps:'Arimo', Arial, sans-serif; --f-mono:'Cousine', monospace;
  --f-text:'STIX Two Text', 'EB Garamond', Georgia, serif; --f-card:'STIX Two Text', Georgia, serif;
  --bg-photo:url("https://images.unsplash.com/photo-1734941932467-825ef7cc4096?w=2000&q=58&auto=format&fit=crop");
- --bg-filter:grayscale(.6) sepia(.38) hue-rotate(-14deg) brightness(.44) contrast(1.08);
+ --bg-filter:grayscale(.55) sepia(.4) hue-rotate(-14deg) brightness(.52) contrast(1.06);
  --runes:none;
 }
 html.wg-light:root{
@@ -5142,7 +5142,7 @@ html.wg-light body .wg-topbar ul.right>li.wg-nav>a, html.wg-light body .wg-topba
 
 /* ---------- la homepage: tutto al centro, come un frontespizio ---------- */
 html body #bd-land.bd-hero{min-height:0!important; padding:70px 20px 40px!important; background:none!important; border:0!important; box-shadow:none!important; overflow:visible!important}
-html body #bd-land .bd-hero-ph, html body #bd-land .bd-hero-light, html body #bd-land .bd-hero-moon{display:none!important}
+html body #bd-land .bd-hero-ph, html body #bd-land .bd-hero-light, html body #bd-land .bd-hero-moon, html body #bd-land.bd-hero::before, html body #bd-land.bd-hero::after{display:none!important}
 html body #bd-land .bd-hero-fog{opacity:.35!important}
 html body #bd-land .bd-hero-grid{display:flex!important; flex-direction:column!important; align-items:center!important; gap:30px!important; max-width:980px!important; margin:0 auto!important; grid-template-columns:none!important}
 html body #bd-land .bd-hero-t{max-width:760px!important; margin:0 auto!important; text-align:center!important; display:flex; flex-direction:column; align-items:center}
@@ -5186,7 +5186,7 @@ html body .board .mback_center{padding:56px 0 30px!important}
 html body .board .mback_center::before, html body .board .mback_center::after{display:none!important; content:none!important}
 html body .board .mback_center .mtitle, html body #forum .container>.board .mtitle{display:inline-block!important; position:relative!important; margin:0!important; padding:15px 26px 14px!important; border:1px solid rgba(240,232,220,.07)!important; background:rgba(17,15,16,.93)!important; box-shadow:0 16px 34px -16px #000!important; font:700 10px/1 var(--ng-sans)!important; font-style:normal!important; letter-spacing:.38em!important; text-transform:uppercase!important; color:#c9c1b7!important; text-shadow:none!important; -webkit-text-fill-color:currentColor!important}
 html body .board .mback_center .mtitle::before{display:none!important; content:none!important}
-html body .board .mback_center .mtitle::after{content:attr(data-kick)!important; display:block!important; position:absolute!important; left:50%!important; top:calc(100% + 14px)!important; transform:translateX(-50%); width:max-content; max-width:80vw; margin:0!important; padding:0!important; border:0!important; background:none!important; font:400 8.5px/1.3 var(--ng-mono)!important; letter-spacing:.2em!important; text-transform:uppercase; color:rgba(230,222,212,.6)!important; opacity:1!important; -webkit-text-fill-color:currentColor!important}
+html body .board .mback_center .mtitle::after{content:attr(data-kick)!important; display:block!important; position:absolute!important; left:50%!important; top:calc(100% + 14px)!important; transform:translateX(-50%); width:max-content; max-width:80vw; margin:0!important; padding:0!important; border:0!important; background:none!important; font:400 8.5px/1.3 var(--ng-mono)!important; letter-spacing:.2em!important; text-transform:uppercase; color:rgba(236,229,219,.78)!important; text-shadow:0 1px 8px #000, 0 0 2px #000; opacity:1!important; -webkit-text-fill-color:currentColor!important}
 html body .board .mback_center .mtitle[data-kick=""]::after{display:none!important}
 html body .board .mback_left, html body .board .mback_right{display:none!important}
 html body .board li.av-cat>.mainbg{margin-top:14px!important}
@@ -5196,6 +5196,8 @@ html body .board .big_list:has(>li.wg-card){display:grid!important; grid-templat
 html body .board .big_list>li.wg-card{display:grid!important; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)!important; grid-template-rows:150px auto!important; min-height:0!important; border-radius:0!important; border:0!important; background:rgba(var(--ng-paper-rgb),.92)!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 28px 50px -28px #000!important; color:var(--ng-ink)!important; clip-path:none!important; overflow:hidden!important; transform:none!important}
 html body .board .big_list>li.wg-card::after{content:''!important; grid-area:1 / 1 / 2 / 3!important; position:relative!important; inset:auto!important; z-index:0!important; display:block!important; width:auto!important; height:auto!important; margin:0!important; border:0!important; opacity:1!important; background:radial-gradient(ellipse 55% 85% at 24% 55%, rgba(var(--ng-wine-rgb),.55), transparent 72%), var(--ng-damask) 0 0 / 64px 64px, linear-gradient(180deg, #161314, #100e0f)!important; box-shadow:inset 0 -1px 0 rgba(240,232,220,.05)}
 html body .board .big_list>li.wg-card::before, html body .board .big_list>li.wg-card.has-img::before{content:''!important; grid-area:1 / 1 / 2 / 2!important; place-self:center!important; position:relative!important; inset:auto!important; z-index:1!important; display:block!important; width:92px!important; height:92px!important; margin:0!important; border:6px solid #0c0a0b!important; border-radius:0!important; box-shadow:0 0 0 1px rgba(240,232,220,.1), 0 12px 26px -8px #000!important; background:var(--img, none) center / cover no-repeat, #2a2425!important; filter:grayscale(.85) sepia(.25) contrast(1.08) brightness(.82)!important; opacity:1!important; -webkit-mask:none!important; mask:none!important; transform:none!important; transition:filter .4s!important}
+html body .board li.av-cat .big_list>li.wg-card:nth-child(n){border-radius:0!important; clip-path:none!important; -webkit-mask:none!important; mask:none!important}
+html body .board li.av-cat:not(.wg-cat-game) .big_list>li.wg-card:last-child:nth-child(odd){grid-column:1 / -1!important; justify-self:center!important; width:calc(50% - 11px)!important}
 html body .board .big_list>li.wg-card:hover::before{filter:grayscale(.2) sepia(.15) brightness(.95)!important}
 html body .board .big_list>li.wg-card .wg-card-top{display:contents!important}
 html body .board .big_list>li.wg-card .bd-seal{display:none!important}
@@ -5236,68 +5238,68 @@ html body .container>.header, html body h1.header.wg-hero{min-height:0!important
 html body .container>.header::before, html body .container>.header::after, html body h1.header.wg-hero::before, html body .header .wg-hero-art{display:none!important}
 html body .container>.header a{display:flex!important; flex-direction:column; align-items:center; gap:10px; text-decoration:none}
 html body .container>.header a::before{display:none!important}
-html body .container>.header a>span:not(.wg-tagline){font:400 clamp(40px, 6vw, 62px)/1 var(--ng-disp)!important; font-style:normal!important; text-transform:uppercase; letter-spacing:.07em!important; color:#ece6dd!important; text-shadow:0 0 24px rgba(240,232,220,.25)!important; background:none!important; -webkit-text-fill-color:currentColor!important}
+html body .container>.header a>span:not(.wg-tagline){font:400 clamp(40px, 6vw, 62px)/1 var(--ng-disp)!important; font-style:normal!important; text-transform:uppercase!important; padding:0!important; letter-spacing:.07em!important; color:#ece6dd!important; text-shadow:0 0 24px rgba(240,232,220,.25)!important; background:none!important; -webkit-text-fill-color:currentColor!important}
 html body .container>.header .wg-tagline{font:700 8.5px/1 var(--ng-sans)!important; font-style:normal!important; letter-spacing:.34em!important; text-transform:uppercase; color:#cfc8bf!important}
 html body .container>.header .wg-tagline::before, html body .container>.header .wg-tagline::after{display:none!important}
 html body .container>ul.nav{justify-content:center!important; background:none!important; border:0!important; box-shadow:none!important}
 html body .container>ul.nav, html body .container>ul.nav a{font:400 8.5px/1 var(--ng-sans)!important; letter-spacing:.22em!important; text-transform:uppercase; color:#b7afa6!important}
 
 /* la testata di una sezione: come una carta di luogo, foto in alto e foglio sotto */
-html body .wg-sec-head{display:grid!important; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)!important; grid-template-rows:200px auto!important; max-width:880px!important; min-height:0!important; margin:10px auto 34px!important; padding:0!important; border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.93)!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 30px 60px -30px #000!important; overflow:hidden!important; color:var(--ng-ink)!important; clip-path:none!important}
-html body .wg-sec-head::before{content:''!important; grid-area:1 / 1 / 2 / 3!important; position:relative!important; inset:auto!important; display:block!important; width:auto!important; height:auto!important; border:0!important; background:var(--img, none) center 55% / cover no-repeat, #1a1617!important; filter:grayscale(.35) sepia(.3) hue-rotate(-10deg) contrast(1.05) brightness(.86)!important; opacity:1!important; -webkit-mask:none!important; mask:none!important}
+html body .wg-sec-head, html.wg-light body .wg-sec-head{display:grid!important; align-items:start!important; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)!important; grid-template-rows:200px auto!important; max-width:880px!important; min-height:0!important; margin:10px auto 34px!important; padding:0!important; border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.93)!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 30px 60px -30px #000!important; overflow:hidden!important; color:var(--ng-ink)!important; clip-path:none!important}
+html body .wg-sec-head::before{content:''!important; grid-area:1 / 1 / 2 / 3!important; align-self:stretch!important; justify-self:stretch!important; position:relative!important; inset:auto!important; display:block!important; width:auto!important; height:auto!important; border:0!important; background:var(--img, none) center 55% / cover no-repeat, #1a1617!important; filter:grayscale(.35) sepia(.3) hue-rotate(-10deg) contrast(1.05) brightness(.86)!important; opacity:1!important; -webkit-mask:none!important; mask:none!important}
 html body .wg-sec-head::after{display:none!important}
 html body .wg-sec-head .wg-sec-text{display:contents!important}
-html body .wg-sec-head h2{grid-area:2 / 1 / 3 / 2!important; align-self:start; margin:44px 16px 0 34px!important; padding:0 0 10px!important; border-bottom:1px solid var(--ng-rule-2)!important; font:500 42px/.98 var(--ng-cap)!important; font-style:normal!important; letter-spacing:-.01em!important; text-transform:uppercase!important; color:var(--ng-ink)!important; text-shadow:none!important; background:none!important; -webkit-text-fill-color:currentColor!important}
-html body .wg-sec-head h2::before, html body .wg-sec-head h2::after{display:none!important}
-html body .wg-sec-head p{grid-area:2 / 2 / 3 / 3!important; margin:40px 34px 0 10px!important; padding:18px 20px!important; border:1px solid var(--ng-rule)!important; box-shadow:inset 0 0 0 4px rgba(255,255,255,.12); font:400 14.5px/1.65 var(--ng-text)!important; font-style:normal!important; text-align:justify; color:var(--ng-ink)!important; max-width:none!important}
+html body .wg-sec-head .wg-sec-text h2, html.wg-light body .wg-sec-head .wg-sec-text h2{grid-area:2 / 1 / 3 / 2!important; align-self:start; margin:44px 16px 0 34px!important; padding:0 0 10px!important; border-bottom:1px solid var(--ng-rule-2)!important; font:500 42px/.98 var(--ng-cap)!important; font-style:normal!important; letter-spacing:-.01em!important; text-transform:uppercase!important; color:var(--ng-ink)!important; text-shadow:none!important; background:none!important; -webkit-text-fill-color:currentColor!important}
+html body .wg-sec-head .wg-sec-text h2::before, html body .wg-sec-head .wg-sec-text h2::after{display:none!important}
+html body .wg-sec-head .wg-sec-text p, html.wg-light body .wg-sec-head .wg-sec-text p{grid-area:2 / 2 / 3 / 3!important; margin:40px 34px 0 10px!important; padding:18px 20px!important; border:1px solid var(--ng-rule)!important; box-shadow:inset 0 0 0 4px rgba(255,255,255,.12); font:400 14.5px/1.65 var(--ng-text)!important; font-style:normal!important; text-align:justify; color:var(--ng-ink)!important; max-width:none!important}
 html body .wg-sec-head .wg-sec-meta{grid-area:3 / 1 / 4 / 3!important; margin:0!important; padding:18px 34px 28px!important; text-align:center}
-html body .wg-sec-head .wg-sec-meta em{font:400 8.5px/1.4 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.22em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
+html body .wg-sec-head .wg-sec-meta em, html body .wg-sec-head .wg-sec-meta *{font:400 8.5px/1.4 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.22em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
 html body .wg-sec-head .wg-sec-acts{grid-area:1 / 1 / 2 / 3!important; place-self:end end!important; margin:0 16px 14px 0!important; z-index:2}
-html body .wg-sec-head .wg-sec-acts a{border-radius:0!important; border:1px solid rgba(240,232,220,.14)!important; background:rgba(17,15,16,.88)!important; font:700 8px/1 var(--ng-sans)!important; letter-spacing:.24em!important; color:#d4ccc2!important; clip-path:none!important}
+html body .wg-sec-head .wg-sec-acts a, html body .wg-sec-head .wg-sec-link{border-radius:0!important; border:1px solid rgba(240,232,220,.14)!important; background:rgba(17,15,16,.88)!important; font:700 8px/1 var(--ng-sans)!important; letter-spacing:.24em!important; color:#d4ccc2!important; clip-path:none!important}
 html body .wg-sec-head .bd-sec-rune{grid-area:1 / 1 / 2 / 3!important; place-self:end center!important; position:relative!important; inset:auto!important; z-index:3; display:flex!important; align-items:center; justify-content:center; width:74px!important; height:74px!important; margin:0 0 -37px!important; padding:14px!important; border:6px solid #2b2627!important; border-radius:0!important; background:#110f10!important; color:#e2cfa4!important; opacity:1!important; box-shadow:0 0 0 1px rgba(240,232,220,.12), 0 10px 40px 4px rgba(var(--ng-gilt-rgb),.28)!important; transform:none!important}
 html body .wg-sec-head .bd-sec-rune svg{width:100%!important; height:100%!important; opacity:1!important}
 
 /* l'elenco delle discussioni: righe di carta */
-html body #forum .forum .big_list{max-width:1000px; margin:0 auto!important}
-html body #forum .big_list>li.wg-trow{border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.92)!important; box-shadow:0 0 0 1px rgba(240,232,220,.05), 0 16px 30px -22px #000!important; color:var(--ng-ink)!important; clip-path:none!important}
-html body #forum .big_list>li.wg-trow:hover{background:rgba(var(--ng-paper-rgb),.98)!important}
-html body #forum .big_list>li.wg-trow h3.web a{font:500 22px/1.1 var(--ng-cap)!important; text-transform:uppercase; letter-spacing:.02em!important; color:var(--ng-ink)!important}
-html body #forum .big_list>li.wg-trow h4.desc{font:400 8.5px/1.4 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.14em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
-html body #forum .big_list>li.wg-trow .xx, html body #forum .big_list>li.wg-trow .yy, html body #forum .big_list>li.wg-trow .zz, html body #forum .big_list>li.wg-trow small, html body #forum .big_list>li.wg-trow span{color:var(--ng-ink-3)!important}
-html body #forum .big_list>li.wg-trow .xx a, html body #forum .big_list>li.wg-trow .zz a{color:#6c2a3a!important}
-html body #forum .big_list>li.wg-trow em{font:500 20px/1 var(--ng-cap)!important; color:var(--ng-ink)!important}
-html body #forum .big_list>li.wg-trow .yy>div{border-color:var(--ng-rule)!important; background:rgba(255,255,255,.1)!important}
-html body #forum .big_list>li.wg-trow .wg-ticon{border-radius:0!important; background:#141213!important; color:#d8c39a!important; border-color:rgba(240,232,220,.1)!important}
+html body:is(#forum,#search) .forum .big_list{max-width:1000px; margin:0 auto!important}
+html body:is(#forum,#search) .forum .big_list>li.wg-trow{border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.92)!important; box-shadow:0 0 0 1px rgba(240,232,220,.05), 0 16px 30px -22px #000!important; color:var(--ng-ink)!important; clip-path:none!important}
+html body:is(#forum,#search) .forum .big_list>li.wg-trow:hover{background:rgba(var(--ng-paper-rgb),.98)!important}
+html body:is(#forum,#search) .forum .big_list>li.wg-trow h3.web a{font:500 22px/1.1 var(--ng-cap)!important; text-transform:uppercase; letter-spacing:.02em!important; color:var(--ng-ink)!important}
+html body:is(#forum,#search) .forum .big_list>li.wg-trow h4.desc{font:400 8.5px/1.4 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.14em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
+html body:is(#forum,#search) .forum .big_list>li.wg-trow .xx, html body:is(#forum,#search) .forum .big_list>li.wg-trow .yy, html body:is(#forum,#search) .forum .big_list>li.wg-trow .zz, html body:is(#forum,#search) .forum .big_list>li.wg-trow small, html body:is(#forum,#search) .forum .big_list>li.wg-trow span{color:var(--ng-ink-3)!important}
+html body:is(#forum,#search) .forum .big_list>li.wg-trow .xx a, html body:is(#forum,#search) .forum .big_list>li.wg-trow .zz a{color:#6c2a3a!important}
+html body:is(#forum,#search) .forum .big_list>li.wg-trow em{font:500 20px/1 var(--ng-cap)!important; color:var(--ng-ink)!important}
+html body:is(#forum,#search) .forum .big_list>li.wg-trow .yy>div{border-color:var(--ng-rule)!important; background:rgba(255,255,255,.1)!important}
+html body:is(#forum,#search) .forum .big_list>li.wg-trow .wg-ticon{border-radius:0!important; background:#141213!important; color:#d8c39a!important; border-color:rgba(240,232,220,.1)!important}
 
 /* ---------- la discussione: titolo su una targa, testata del personaggio d'inchiostro, testo su carta ---------- */
 html body .topic>.skin_tbl>table.mback, html body table.mback.av-thead{background:none!important; border:0!important; box-shadow:none!important}
 html body .topic table.mback.av-thead .mback_center{padding:20px 0 8px!important; text-align:center!important}
 html body .topic table.mback.av-thead .mtitle, html body .topic table.mback.av-thead h2, html body .topic table.mback.av-thead h1{display:inline-block!important; margin:0!important; padding:16px 30px 13px!important; border:1px solid rgba(240,232,220,.08)!important; background:rgba(22,19,20,.82)!important; box-shadow:0 20px 40px -20px #000!important; font:400 clamp(28px, 4vw, 44px)/1 var(--ng-disp)!important; font-style:normal!important; letter-spacing:.06em!important; text-transform:uppercase!important; color:#e9e3da!important; text-shadow:0 0 20px rgba(240,232,220,.2)!important; -webkit-text-fill-color:currentColor!important}
 
-html body li.post.al3-post:not(.al3-is-sheet) tr.center{display:block!important}
-html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.left{display:block!important; width:auto!important; max-width:none!important; position:static!important; padding:0!important; border:0!important; background:none!important}
-html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right{display:block!important; width:auto!important; padding:0!important; border:0!important; background:none!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc{position:relative!important; top:auto!important; display:grid!important; grid-template-columns:190px minmax(0,1fr)!important; grid-template-rows:auto auto auto 1fr!important; column-gap:34px!important; row-gap:8px!important; align-items:start; min-height:170px; margin:0!important; padding:0 30px 0 0!important; border:1px solid rgba(240,232,220,.06)!important; border-radius:0!important; background:radial-gradient(ellipse 50% 100% at 12% 50%, rgba(var(--ng-wine-rgb),.4), transparent 70%), var(--ng-damask) 0 0 / 64px 64px, linear-gradient(180deg, #171415, #100e0f)!important; box-shadow:0 24px 44px -26px #000!important; text-align:left!important; clip-path:none!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc::before, html body li.post.al3-post:not(.al3-is-sheet) .al-pc::after{display:none!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc-pic{grid-area:1 / 1 / 6 / 2!important; align-self:stretch; width:auto!important; height:auto!important; min-height:170px; margin:0!important; padding:0!important; border:0!important; border-radius:0!important; aspect-ratio:auto!important; overflow:hidden; box-shadow:12px 0 40px -6px rgba(var(--ng-gilt-rgb),.32)!important; -webkit-mask:none!important; mask:none!important; clip-path:none!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc-pic img{width:100%!important; height:100%!important; object-fit:cover!important; object-position:50% 22%!important; border-radius:0!important; filter:sepia(.55) saturate(1.3) hue-rotate(-8deg) contrast(1.05)!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc-pic .al-crest{display:none!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name{grid-column:2!important; margin:34px 0 0!important; padding:0!important; border:0!important; background:none!important; text-align:left!important; clip-path:none!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name::before, html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name::after{display:none!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name a{display:inline-block; padding-bottom:8px; border-bottom:1px solid rgba(var(--ng-gilt-rgb),.55); font:400 clamp(30px, 3.6vw, 46px)/1 var(--ng-disp)!important; font-style:normal!important; letter-spacing:.05em!important; text-transform:uppercase; color:#e8e2d9!important; -webkit-text-fill-color:currentColor!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name small{display:block!important; margin-top:10px!important; font:700 8px/1.5 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.16em!important; text-transform:uppercase; color:#a89f96!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc .olf-chips, html body li.post.al3-post:not(.al3-is-sheet) .al-pc .bd-prof{grid-column:2!important; justify-content:flex-start!important; margin:2px 0 0!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc .olf-chips span, html body li.post.al3-post:not(.al3-is-sheet) .al-pc .bd-pchip{border-radius:0!important; font:700 7.5px/1 var(--ng-sans)!important; letter-spacing:.2em!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc>*:last-child:not(.al-pc-pic){grid-column:2!important; margin-bottom:22px!important}
-html body li.post.al3-post:not(.al3-is-sheet) .al-pc .al-pc-who, html body li.post.al3-post:not(.al3-is-sheet) .al-pc>div:last-child{justify-content:flex-start!important; text-align:left!important; border:0!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center{display:block!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.left{display:block!important; width:auto!important; max-width:none!important; position:static!important; padding:0!important; border:0!important; background:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right{display:block!important; width:auto!important; padding:0!important; border:0!important; background:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc{position:relative!important; top:auto!important; display:grid!important; grid-template-columns:190px minmax(0,1fr)!important; grid-template-rows:auto auto auto 1fr!important; column-gap:34px!important; row-gap:8px!important; align-items:start; min-height:170px; margin:0!important; padding:0 30px 0 0!important; border:1px solid rgba(240,232,220,.06)!important; border-radius:0!important; background:radial-gradient(ellipse 50% 100% at 12% 50%, rgba(var(--ng-wine-rgb),.4), transparent 70%), var(--ng-damask) 0 0 / 64px 64px, linear-gradient(180deg, #171415, #100e0f)!important; box-shadow:0 24px 44px -26px #000!important; text-align:left!important; clip-path:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc::before, html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc::after{display:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc-pic{grid-area:1 / 1 / 6 / 2!important; align-self:stretch; width:auto!important; height:auto!important; min-height:170px; margin:0!important; padding:0!important; border:0!important; border-radius:0!important; aspect-ratio:auto!important; overflow:hidden; box-shadow:12px 0 40px -6px rgba(var(--ng-gilt-rgb),.32)!important; -webkit-mask:none!important; mask:none!important; clip-path:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc-pic img{width:100%!important; height:100%!important; object-fit:cover!important; object-position:50% 22%!important; border-radius:0!important; filter:sepia(.55) saturate(1.3) hue-rotate(-8deg) contrast(1.05)!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc-pic .al-crest{display:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc-name{grid-column:2!important; margin:34px 0 0!important; padding:0!important; border:0!important; background:none!important; text-align:left!important; clip-path:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc-name::before, html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc-name::after{display:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc-name a{display:inline-block; padding-bottom:8px; border-bottom:1px solid rgba(var(--ng-gilt-rgb),.55); font:400 clamp(30px, 3.6vw, 46px)/1 var(--ng-disp)!important; font-style:normal!important; letter-spacing:.05em!important; text-transform:uppercase; color:#e8e2d9!important; -webkit-text-fill-color:currentColor!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc-name small{display:block!important; margin-top:10px!important; font:700 8px/1.5 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.16em!important; text-transform:uppercase; color:#a89f96!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc .olf-chips, html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc .bd-prof{grid-column:2!important; justify-content:flex-start!important; margin:2px 0 0!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc .olf-chips span, html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc .bd-pchip{border-radius:0!important; font:700 7.5px/1 var(--ng-sans)!important; letter-spacing:.2em!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc>*:last-child:not(.al-pc-pic){grid-column:2!important; margin-bottom:22px!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc .al-pc-who, html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc>div:last-child{justify-content:flex-start!important; text-align:left!important; border:0!important}
 
-html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right>.color, html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right table.color{display:block!important; max-width:none!important; margin:18px 0 0!important; padding:clamp(28px, 6vw, 70px) clamp(22px, 11%, 120px)!important; border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.94)!important; box-shadow:0 0 0 1px rgba(240,232,220,.05), 0 30px 60px -30px #000!important; outline:1px solid var(--ng-rule); outline-offset:-18px; color:var(--ng-ink)!important; font:500 15px/1.9 var(--ng-text)!important; text-align:justify; --text:var(--ng-ink); --text-strong:#0f0d0e; --muted:var(--ng-ink-3); --gold-text:#6c2a3a; --line:var(--ng-rule); --line2:var(--ng-rule-2)}
-html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color b, html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color strong{color:#0f0d0e!important}
-html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color i, html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color em{color:#55212f!important}
-html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color a{color:#6c2a3a!important}
-html body li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color img{filter:none}
-html body li.post .al3-pbar{border:0!important; background:none!important; font:400 8px/1 var(--ng-sans)!important; letter-spacing:.2em!important; text-transform:uppercase; color:#a59c93!important}
-html body li.post .al3-pbar *{font-family:var(--ng-sans)!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right>.color, html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right table.color{display:block!important; max-width:none!important; margin:18px 0 0!important; padding:clamp(28px, 6vw, 70px) clamp(22px, 11%, 120px)!important; border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.94)!important; box-shadow:0 0 0 1px rgba(240,232,220,.05), 0 30px 60px -30px #000!important; outline:1px solid var(--ng-rule); outline-offset:-18px; color:var(--ng-ink)!important; font:500 15px/1.9 var(--ng-text)!important; text-align:justify; --text:var(--ng-ink); --text-strong:#0f0d0e; --muted:var(--ng-ink-3); --gold-text:#6c2a3a; --line:var(--ng-rule); --line2:var(--ng-rule-2)}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color b, html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color strong{color:#0f0d0e!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color i, html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color em{color:#55212f!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color a{color:#6c2a3a!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.right .color img{filter:none}
+html body#topic li.post .al3-pbar{border:0!important; background:none!important; font:400 8px/1 var(--ng-sans)!important; letter-spacing:.2em!important; text-transform:uppercase; color:#a59c93!important}
+html body#topic li.post .al3-pbar *{font-family:var(--ng-sans)!important}
 
 /* ---------- i pannelli della piazza: fogli di carta ---------- */
 html body .bd-hall>div, html body .bd-hall>section{--panel:transparent; --panel2:rgba(255,255,255,.12); --panel3:rgba(255,255,255,.2); --tile:rgba(29,26,27,.08); --text:var(--ng-ink); --text-strong:#0f0d0e; --soft:var(--ng-ink-2); --muted:var(--ng-ink-3); --dim:var(--ng-ink-3); --faint:#8a8183; --line:var(--ng-rule); --line2:var(--ng-rule-2); --line3:rgba(29,26,27,.4); --gold-text:#6c2a3a; --acc:#6c2a3a; background:rgba(var(--ng-paper-rgb),.93)!important; border:0!important; border-radius:0!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 28px 50px -28px #000!important; color:var(--ng-ink)!important; clip-path:none!important}
@@ -5327,6 +5329,55 @@ html body form.al3-qr, html body .al-partners{border-radius:0!important; border:
 html body .bd-foot{background:rgba(14,12,13,.92)!important; border-top:1px solid rgba(240,232,220,.07)!important}
 html body .bd-foot, html body .bd-foot a{font-family:var(--ng-sans)!important; letter-spacing:.14em}
 
+
+/* ---------- correzioni: i fogli della piazza ---------- */
+html body .bd-hall .wg-hub, html body .bd-hall .wg-hub>*{border-radius:0!important}
+html body .bd-hall .wg-hub{border-color:var(--ng-rule)!important; background:rgba(255,255,255,.08)!important}
+html body .bd-hall .wg-recent-item{border:1px solid var(--ng-rule)!important; border-left:3px solid #6c2a3a!important; border-radius:0!important; background:rgba(255,255,255,.16)!important; box-shadow:none!important}
+html body .bd-hall .wg-recent-item:hover{background:rgba(255,255,255,.3)!important}
+html body .bd-hall .wg-recent-title{font:600 15px/1.2 var(--ng-cap)!important; letter-spacing:.03em!important; text-transform:uppercase; color:var(--ng-ink)!important}
+html body .bd-hall .wg-recent-txt small, html body .bd-hall .wg-recent-txt small a, html body .bd-hall .wg-recent-item time{font:400 8px/1.5 var(--ng-sans)!important; letter-spacing:.16em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
+html body .bd-hall .wg-recent-item .wg-ava{border-radius:0!important; filter:grayscale(.6) sepia(.3)}
+html body .bd-hall .bd-not time b{color:#f0e8dc!important}
+html body .bd-hall .bd-not time{color:#bfb5a8!important}
+html body .bd-hall .bd-roll-l li, html body .bd-hall .bd-new-l li{border-color:var(--ng-rule)!important}
+
+/* i Collegi: il motto resta del colore del Collegio, ma scurito per la carta */
+html body .bd-collegi>.bd-col{--panel:var(--ng-paper); --panel2:var(--ng-paper-2); --panel3:var(--ng-paper-3); --head:var(--ng-paper); border-radius:120px 120px 0 0!important; border-color:rgba(29,26,27,.2)!important}
+html body .bd-collegi .bd-col-m{color:color-mix(in srgb, var(--cc) 52%, #1d1a1b)!important; font-weight:600!important}
+html body .bd-collegi .bd-col-k, html body .bd-collegi .bd-col-f span{font:700 8px/1.4 var(--ng-sans)!important; letter-spacing:.26em!important; color:var(--ng-ink-3)!important}
+html body .bd-collegi .bd-col-d{font:400 14px/1.6 var(--ng-text)!important; color:var(--ng-ink-2)!important}
+html body .bd-collegi .bd-col-f b{font:500 18px/1 var(--ng-cap)!important; text-transform:uppercase; color:var(--ng-ink)!important}
+html body .bd-collegi .bd-col-pic{filter:grayscale(.6) sepia(.35) contrast(1.05)!important}
+html body .bd-collegi .bd-col-crest{background:#121011!important}
+
+/* il Libro dei Nomi in fondo: un foglio con le colonne, come la striscia del lunario */
+html body #al-registry{--panel:transparent; --panel2:rgba(255,255,255,.12); --panel3:rgba(255,255,255,.2); --head:transparent; --tile:rgba(29,26,27,.08); --text:var(--ng-ink); --text-strong:#0f0d0e; --soft:var(--ng-ink-2); --muted:var(--ng-ink-3); --dim:var(--ng-ink-3); --faint:#8a8183; --line:var(--ng-rule); --line2:var(--ng-rule-2); --line3:rgba(29,26,27,.4); --gold-text:#6c2a3a; --acc:#6c2a3a; border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.93)!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 30px 60px -30px #000!important; color:var(--ng-ink)!important; clip-path:none!important}
+html body #al-registry::before, html body #al-registry::after{display:none!important}
+html body #al-registry .al-reg-col{border:0!important; border-left:1px solid var(--ng-rule)!important; border-radius:0!important; background:none!important; box-shadow:none!important}
+html body #al-registry .al-reg-col:first-child{border-left:0!important}
+html body #al-registry .al-reg-card{border-radius:0!important; background:#151213!important; --text:#e8e2d9; --text-strong:#f0ebe3; --muted:#a89f96; color:#e8e2d9!important}
+html body #al-registry .al-sec-head *{text-shadow:none!important}
+html body #al-registry .al-pop-bar{background:rgba(29,26,27,.12)!important}
+html body #al-registry .al-reg-chip, html body #al-registry .al-reg-go, html body #al-registry a.al-reg-q{border-radius:0!important}
+
+/* ---------- correzioni: la discussione ---------- */
+html body#topic .topic table.av-thead .mback_center::before, html body#topic .topic table.av-thead .mback_center::after, html body#topic .topic table.av-thead .mtitle::before, html body#topic .topic table.av-thead .mtitle::after{display:none!important; content:none!important}
+html body#topic .topic table.av-thead .mtitle{display:flex!important; flex-direction:column!important; align-items:center!important; gap:14px!important; margin:0!important; padding:0!important; border:0!important; background:none!important; box-shadow:none!important}
+html body#topic .topic table.av-thead .al-topic-kick, html body#topic .topic table.av-thead .al-topic-kick *{margin:0!important; padding:0!important; border:0!important; background:none!important; font:700 9px/1 var(--ng-sans)!important; letter-spacing:.34em!important; text-transform:uppercase; color:#cfc8bf!important; text-shadow:0 1px 8px #000}
+html body#topic .topic table.av-thead .al-topic-kick::before, html body#topic .topic table.av-thead .al-topic-kick::after{display:none!important}
+html body#topic .topic table.av-thead h1{display:block!important; margin:0!important; padding:17px 32px 14px!important; border:1px solid rgba(240,232,220,.08)!important; background:rgba(20,18,19,.86)!important; box-shadow:0 20px 40px -20px #000!important; font:400 clamp(30px, 4.4vw, 50px)/1 var(--ng-disp)!important; font-style:normal!important; letter-spacing:.06em!important; text-transform:uppercase!important; color:#ece6dd!important; text-shadow:0 0 20px rgba(240,232,220,.2)!important; -webkit-text-fill-color:currentColor!important}
+html body#topic .topic table.av-thead h2.mdesc{display:block!important; margin:0!important; padding:0!important; border:0!important; background:none!important; box-shadow:none!important; font:400 9px/1.4 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.2em!important; text-transform:uppercase!important; color:rgba(236,229,219,.8)!important; text-shadow:0 1px 8px #000!important; -webkit-text-fill-color:currentColor!important}
+html body#topic .topic table.av-thead h2.mdesc::before{content:none!important}
+html body#topic .topic table.av-thead, html body#topic .topic>.skin_tbl>table.mback{background:none!important; border:0!important; box-shadow:none!important}
+html body#topic .topic>.skin_tbl{background:none!important; border:0!important; box-shadow:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet)>table, html body#topic li.post.al3-post:not(.al3-is-sheet)>table>tbody{display:block!important; width:auto!important; border:0!important; background:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.center>td.al-has-pc{width:auto!important; min-width:0!important; padding:0!important; border:0!important; background:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet){max-width:960px; margin-left:auto!important; margin-right:auto!important; border:0!important; background:none!important; box-shadow:none!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.title2{display:block!important; background:none!important; border:0!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.title2>td{display:block!important; width:auto!important; background:none!important; border:0!important}
+html body#topic li.post.al3-post:not(.al3-is-sheet) tr.title2>td.left:empty{display:none!important}
+
 /* ---------- telefoni ---------- */
 @media (max-width: 760px){
  html body .board .big_list:has(>li.wg-card){grid-template-columns:minmax(0,1fr)!important}
@@ -5341,12 +5392,12 @@ html body .bd-foot, html body .bd-foot a{font-family:var(--ng-sans)!important; l
  html body .board li.wg-cat-game .big_list>li.wg-card .wg-card-desc{grid-area:3 / 1 / 4 / 2!important; margin:16px 22px 0!important}
  html body .board li.wg-cat-game .big_list>li.wg-card .wg-card-bar{grid-area:4 / 1 / 5 / 2!important; padding:16px 22px 24px!important}
  html body .wg-sec-head{grid-template-columns:minmax(0,1fr)!important; grid-template-rows:160px auto auto auto!important}
- html body .wg-sec-head h2{grid-area:2 / 1 / 3 / 2!important; margin:48px 22px 0!important; font-size:32px!important}
- html body .wg-sec-head p{grid-area:3 / 1 / 4 / 2!important; margin:16px 22px 0!important}
+ html body .wg-sec-head .wg-sec-text h2, html.wg-light body .wg-sec-head .wg-sec-text h2{grid-area:2 / 1 / 3 / 2!important; margin:48px 22px 0!important; font-size:32px!important}
+ html body .wg-sec-head .wg-sec-text p, html.wg-light body .wg-sec-head .wg-sec-text p{grid-area:3 / 1 / 4 / 2!important; margin:16px 22px 0!important}
  html body .wg-sec-head .wg-sec-meta{grid-area:4 / 1 / 5 / 2!important}
  html body #bd-land .bd-quick{grid-template-columns:minmax(0,1fr)!important}
  html body #bd-land .bd-alm>*, html body #bd-land .bd-alm-l>li{min-width:42%; border-left:0!important; border-top:1px solid var(--ng-rule)!important}
- html body li.post.al3-post:not(.al3-is-sheet) .al-pc{grid-template-columns:110px minmax(0,1fr)!important; column-gap:18px!important; padding-right:16px!important}
- html body li.post.al3-post:not(.al3-is-sheet) .al-pc-name{margin-top:20px!important}
+ html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc{grid-template-columns:110px minmax(0,1fr)!important; column-gap:18px!important; padding-right:16px!important}
+ html body#topic li.post.al3-post:not(.al3-is-sheet) .al-pc-name{margin-top:20px!important}
  .ng-cap{width:160px; height:256px}
 }
