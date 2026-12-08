@@ -260,7 +260,7 @@ var WG_CONFIG = {
     f65123549: { img: olfPhoto("1777430926837-f226c651f9cf"), quote: "Un volto per ogni nome. Gli specchi non dimenticano." },
     f65123550: { img: olfPhoto("1725023860191-74206dfd4982"), quote: "Fili rossi, vecchi debiti e amori che non si dicono." },
     f65123551: { img: olfPhoto("1632489464296-54239e764455"), quote: "Si studia di giorno. Si sbaglia di notte." },
-    f65123552: { img: olfPhoto("1738599524030-1292a75bee57"), quote: "Le finestre restano accese fino a tardi. Qualcuno ascolta sempre." },
+    f65123552: { img: olfPhoto("1669406999318-4ac6e433afda"), quote: "Le finestre restano accese fino a tardi. Qualcuno ascolta sempre." },
     f65123553: { img: olfPhoto("1741273738864-3a8be4d986be"), quote: "Il Notturno ferma a mezzanotte meno un minuto. Non aspetta nessuno." },
     f65123554: { img: olfPhoto("1506452305024-9d3f02d1c9b5"), quote: "Non seguire le lucciole. Soprattutto se ti chiamano per nome." },
     f65123555: { img: olfPhoto("1608479709386-98826dbb642b"), quote: "Tutto ha un prezzo. A mezzanotte, anche i ricordi." },

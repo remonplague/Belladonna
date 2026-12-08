@@ -34,7 +34,7 @@
     'html.al-locked body::before,html.al-locked body::after{content:none!important}' +
     'html.al-locked #al-gate{display:block;position:fixed;inset:0;z-index:9;overflow:hidden;background:#09070b;font-family:"EB Garamond",Georgia,serif;color:#efe5d3}' +
     /* il vicolo: la foto del borgo di notte, sfocata */
-    '#al-gate .sg-alley{position:absolute;inset:-20px;background:url("https://images.unsplash.com/photo-1738599524030-1292a75bee57?w=1800&q=60&auto=format&fit=crop") center/cover no-repeat;filter:saturate(.55) blur(3px) brightness(.26)}' +
+    '#al-gate .sg-alley{position:absolute;inset:-20px;background:url("https://images.unsplash.com/photo-1669406999318-4ac6e433afda?w=1800&q=60&auto=format&fit=crop") center/cover no-repeat;filter:saturate(.55) blur(3px) brightness(.26)}' +
     '#al-gate .sg-alley::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 40% 55% at 50% 50%,rgba(217,168,91,.16),transparent 70%),radial-gradient(ellipse 120% 90% at 50% 50%,transparent 40%,rgba(0,0,0,.88))}' +
     '#al-gate canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}' +
     /* il muro dei Dormienti */
