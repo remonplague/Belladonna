@@ -5045,3 +5045,16 @@ html.wg-light .bd-glyph{color:#8a5a1f}
 .bd-card:hover, .bd-card:focus-visible{transform:rotate(calc(var(--o) * 1.5deg)) translateY(-26px) scale(1.07)}
 @media (max-height:760px){.bd-dk-h h2{font-size:44px!important}.bd-dk-s{display:none}.bd-card{--w:min(150px, 12.5vw)}}
 #topic .topic .av-thead .mtitle, #topic .av-thead .mtitle{font:italic 500 clamp(32px, 3.6vw, 46px)/1.05 var(--f-display)!important; letter-spacing:0!important; text-transform:none!important}
+/* Magnolia: la barra resta d'inchiostro, con i suoi colori */
+html.wg-light body .wg-topbar{--panel:#151118; --panel2:#1b161f; --panel3:#231c28; --tile:#2c2333; --line:#211b26; --line2:#2f2636; --line3:#4a3d52; --text:#ddd3c4; --text-strong:#f6eedf; --soft:#c9bdae; --muted:#a2968a; --faint:#6c6270; --gold-text:#d9a85b; --acc:#d9a85b; --acc-rgb:217,168,91; color-scheme:dark}
+html.wg-light .wg-topbar .menuwrap li>a, html.wg-light .wg-topbar .wg-ico, html.wg-light .wg-topbar li.wg-nav>a .wg-ico{background-color:transparent!important; color:#cfc3b6!important}
+html.wg-light .wg-topbar input[type=text], html.wg-light .wg-topbar input[type=search]{background:#151118!important; color:#f6eedf!important; border-color:#2f2636!important}
+/* Magnolia: la testata resta di notte */
+html.wg-light .bd-hero .bd-btn:not(.is-main){background:rgba(11,9,14,.55); color:#f6eedf!important}
+html.wg-light .bd-hero .bd-btn.is-ghost{background:none}
+html.wg-light .bd-hero{--muted:#a2968a; --soft:#c9bdae}
+html.wg-light .wg-card .wg-chips a{background:rgba(255,255,255,.7)!important; color:var(--text-strong)!important; border-color:rgba(var(--candle-rgb),.45)!important}
+/* la luna sbuca dietro il lunario, il testo resta leggibile sulla foto */
+.bd-hero-moon{right:9%!important; top:7%!important; width:min(128px, 13vw)!important}
+.bd-hero::before{background:linear-gradient(180deg, rgba(9,7,11,.55) 0%, rgba(9,7,11,0) 26%, rgba(9,7,11,.05) 55%, rgba(11,9,13,.97) 100%), linear-gradient(90deg, rgba(9,7,11,.9) 0%, rgba(9,7,11,.6) 38%, rgba(9,7,11,.1) 62%, transparent 72%)!important}
+.bd-dc-in h3{font:italic 500 34px/1 var(--f-display)!important; letter-spacing:0!important; text-transform:none!important}
