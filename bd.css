@@ -5102,9 +5102,10 @@ html.wg-light .wg-card .wg-chips a{background:rgba(255,255,255,.7)!important; co
  --bg-filter:grayscale(.55) sepia(.4) hue-rotate(-14deg) brightness(.52) contrast(1.06);
  --runes:none;
 }
-html.wg-light:root{
- --bg-filter:grayscale(.75) sepia(.3) hue-rotate(-14deg) brightness(.78) contrast(.92);
- --page:#2a2627;
+html.wg-light:root:root{
+ --bg-photo:url("https://images.unsplash.com/photo-1734941932467-825ef7cc4096?w=2000&q=58&auto=format&fit=crop");
+ --bg-filter:grayscale(.5) sepia(.42) hue-rotate(-14deg) brightness(.9) contrast(.9);
+ --ng-paper:#e3dfd8; --ng-paper-rgb:227,223,216;
 }
 
 /* ---------- il fondo: la valle ferma dietro a tutto, puntinata come una vecchia stampa ---------- */
@@ -5120,8 +5121,8 @@ html body .wg-topbar{background:rgba(17,15,16,.93)!important; border-bottom:1px 
 html body .wg-topbar::before, html body .wg-topbar::after{display:none!important}
 html body .wg-topbar ul.right>li.wg-nav>a, html body .wg-topbar ul.left>li>a{font:700 9px/1 var(--ng-sans)!important; letter-spacing:.26em!important; color:#bdb5ac!important}
 html body .wg-topbar .bd-brand .bd-word, html body .wg-topbar .bd-word{font-family:var(--ng-disp)!important; font-style:normal!important; text-transform:uppercase; letter-spacing:.08em!important}
-html.wg-light body .wg-topbar{background:rgba(232,227,220,.95)!important}
-html.wg-light body .wg-topbar ul.right>li.wg-nav>a, html.wg-light body .wg-topbar ul.left>li>a{color:#3e3739!important}
+html.wg-light body .wg-topbar{--text:#d8d2ca; --text-strong:#f0ebe3; --soft:#c3bbb2; --muted:#9a918a; --dim:#857c76; --faint:#676060; --panel:#161314; --panel2:#1b1819; --panel3:#231f20; --line:#272223; --line2:#352f30; --line3:#544b4c; --gold-text:#c4a46a; --acc:#c4a46a; --acc-rgb:196,164,106; --hero-title:#f0ebe3; background:rgba(17,15,16,.93)!important; color:#d8d2ca}
+html.wg-light body .wg-topbar ul.right>li.wg-nav>a, html.wg-light body .wg-topbar ul.left>li>a, html.wg-light body .wg-topbar .bd-word{color:#d8d2ca!important}
 
 /* ---------- la capsula: la tavola della belladonna in una cornice ovale, con un'orbita e due stelle ---------- */
 .ng-cap{position:relative; width:212px; height:340px; margin:0 auto 26px; isolation:isolate}
@@ -5263,7 +5264,7 @@ html body .wg-sec-head .bd-sec-rune svg{width:100%!important; height:100%!import
 html body:is(#forum,#search) .forum .big_list{max-width:1000px; margin:0 auto!important}
 html body:is(#forum,#search) .forum .big_list>li.wg-trow{border:0!important; border-radius:0!important; background:rgba(var(--ng-paper-rgb),.92)!important; box-shadow:0 0 0 1px rgba(240,232,220,.05), 0 16px 30px -22px #000!important; color:var(--ng-ink)!important; clip-path:none!important}
 html body:is(#forum,#search) .forum .big_list>li.wg-trow:hover{background:rgba(var(--ng-paper-rgb),.98)!important}
-html body:is(#forum,#search) .forum .big_list>li.wg-trow h3.web a{font:500 22px/1.1 var(--ng-cap)!important; text-transform:uppercase; letter-spacing:.02em!important; color:var(--ng-ink)!important}
+html body:is(#forum,#search) .forum .big_list>li.wg-trow h3.web a{font:500 22px/1.1 var(--ng-cap)!important; text-transform:uppercase!important; letter-spacing:.02em!important; color:var(--ng-ink)!important}
 html body:is(#forum,#search) .forum .big_list>li.wg-trow h4.desc{font:400 8.5px/1.4 var(--ng-mono)!important; font-style:normal!important; letter-spacing:.14em!important; text-transform:uppercase; color:var(--ng-ink-3)!important}
 html body:is(#forum,#search) .forum .big_list>li.wg-trow .xx, html body:is(#forum,#search) .forum .big_list>li.wg-trow .yy, html body:is(#forum,#search) .forum .big_list>li.wg-trow .zz, html body:is(#forum,#search) .forum .big_list>li.wg-trow small, html body:is(#forum,#search) .forum .big_list>li.wg-trow span{color:var(--ng-ink-3)!important}
 html body:is(#forum,#search) .forum .big_list>li.wg-trow .xx a, html body:is(#forum,#search) .forum .big_list>li.wg-trow .zz a{color:#6c2a3a!important}
@@ -5306,7 +5307,7 @@ html body .bd-hall>div::before, html body .bd-hall>div::after{display:none!impor
 html body .bd-side>div{--panel:transparent; --text:var(--ng-ink); --text-strong:#0f0d0e; --muted:var(--ng-ink-3); --line:var(--ng-rule); --line2:var(--ng-rule-2); --gold-text:#6c2a3a; background:rgba(var(--ng-paper-rgb),.93)!important; border:0!important; border-radius:0!important; box-shadow:0 0 0 1px rgba(240,232,220,.06), 0 24px 44px -26px #000!important; color:var(--ng-ink)!important}
 html body .bd-hall>.bd-side{background:none!important; box-shadow:none!important}
 html body .bd-sh .bd-sh-k{font:700 8px/1.3 var(--ng-sans)!important; letter-spacing:.3em!important; color:var(--ng-ink-3)!important}
-html body .bd-sh h2{font:500 26px/1.05 var(--ng-cap)!important; font-style:normal!important; letter-spacing:.01em!important; text-transform:uppercase; color:var(--ng-ink)!important; -webkit-text-fill-color:currentColor!important}
+html body .bd-sh h2, html.wg-light body .bd-sh h2{font:500 26px/1.05 var(--ng-cap)!important; font-style:normal!important; letter-spacing:.01em!important; text-transform:uppercase!important; color:var(--ng-ink)!important; -webkit-text-fill-color:currentColor!important}
 html body .bd-sh h2::after{background:var(--ng-rule-2)!important}
 html body .bd-hall .bd-not b, html body .bd-hall .bd-new-l b{font-family:var(--ng-cap)!important; text-transform:uppercase; letter-spacing:.03em}
 html body .bd-hall .bd-not time, html body .bd-hall .bd-not-s{border-radius:0!important; background:#141213!important; color:#e2cfa4!important; border-color:rgba(29,26,27,.3)!important}
@@ -5376,6 +5377,9 @@ html body#topic li.post.al3-post:not(.al3-is-sheet){max-width:960px; margin-left
 html body#topic li.post.al3-post:not(.al3-is-sheet) tr.title2{display:block!important; background:none!important; border:0!important}
 html body#topic li.post.al3-post:not(.al3-is-sheet) tr.title2>td{display:block!important; width:auto!important; background:none!important; border:0!important}
 html body#topic li.post.al3-post:not(.al3-is-sheet) tr.title2>td.left:empty{display:none!important}
+
+html body .bd-hall .bd-new-l small, html body .bd-hall .bd-new-l em, html body .bd-hall .bd-new-l span{color:var(--ng-ink-3)!important}
+html body .bd-hall .bd-new-l b+span, html body .bd-hall .bd-new-l [style*="--vc"]{color:#6c2a3a!important}
 
 /* ---------- telefoni ---------- */
 @media (max-width: 760px){
